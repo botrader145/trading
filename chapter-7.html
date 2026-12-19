@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading from Zero · Chapter 7: You, the trader</title>
+<link rel="stylesheet" href="book.css">
+</head>
+<body>
+<div class="nav"><a href="index.html">Contents</a> &nbsp;·&nbsp; <a href="chapter-6.html">← Strategy and testing</a> &nbsp;·&nbsp; <span class="here">Chapter 7: You, the trader</span> &nbsp;·&nbsp; <a href="reference.html">Glossary and checklist →</a> &nbsp;·&nbsp; <a href="TradingFromZero.pdf">Download PDF</a></div>
+<div class="page" id="p45">
+  <div class="top"><span><b>Chapter 7</b> &nbsp;·&nbsp; You, the trader</span><span class="num">45</span></div>
+  <h1>The hardest part is you</h1>
+  <p class="lead">Candles, stops and position sizes take weeks to learn. Controlling yourself takes <b>years</b>. Most traders
+  don't fail because their strategy is bad: they fail because they <b>don't follow it</b> when it counts.</p>
+
+  <h2>Same strategy, 50 trades: the rules vs a real human</h2>
+  <svg viewBox="0 0 640 178" style="width:100%;height:47mm">
+    <line x1="0" y1="110" x2="640" y2="110" stroke="#94a3b8"/>
+    <text x="636" y="106" font-size="9.5" text-anchor="end" fill="#64748b">0R</text>
+    <rect x="20" y="26" width="76" height="84" rx="3" fill="#16a34a"/>
+    <rect x="130" y="26" width="76" height="42" rx="3" fill="#dc2626"/>
+    <rect x="240" y="68" width="76" height="28" rx="3" fill="#dc2626"/>
+    <rect x="350" y="96" width="76" height="14" rx="3" fill="#dc2626"/>
+    <rect x="460" y="110" width="76" height="21" rx="3" fill="#dc2626"/>
+    <rect x="570" y="110" width="62" height="21" rx="3" fill="#7f1d1d"/>
+    <g stroke="#94a3b8" stroke-dasharray="3 3"><line x1="96" y1="26" x2="130" y2="26"/><line x1="206" y1="68" x2="240" y2="68"/><line x1="316" y1="96" x2="350" y2="96"/><line x1="426" y1="110" x2="460" y2="110"/><line x1="536" y1="131" x2="570" y2="131"/></g>
+    <g font-size="11" font-weight="800" text-anchor="middle">
+      <text x="58" y="20" fill="#166534">+12R</text><text x="168" y="20" fill="#991b1b">−6R</text><text x="278" y="62" fill="#991b1b">−4R</text>
+      <text x="388" y="90" fill="#991b1b">−2R</text><text x="498" y="146" fill="#991b1b">−3R</text><text x="601" y="146" fill="#7f1d1d">= −3R</text></g>
+    <g font-size="9.5" text-anchor="middle" fill="#334155">
+      <text x="58" y="160">rules followed</text><text x="58" y="172">perfectly</text>
+      <text x="168" y="160">skipped 3 winners</text><text x="168" y="172">(fear)</text>
+      <text x="278" y="160">closed 4 winners</text><text x="278" y="172">at 1R (fear)</text>
+      <text x="388" y="160">moved the stop</text><text x="388" y="172">twice (hope)</text>
+      <text x="498" y="160">3 revenge</text><text x="498" y="172">trades (anger)</text>
+      <text x="601" y="160" font-weight="700">what the</text><text x="601" y="172" font-weight="700">human made</text></g>
+  </svg>
+  <p class="s">Not one of these mistakes is about the chart. Every one of them is a <b>feeling</b> that won.</p>
+
+  <h2>The emotions of one account</h2>
+  <svg viewBox="0 0 640 120" style="width:100%;height:32mm">
+    <polyline fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" points="0,95 60,70 120,40 170,20 220,32 280,58 340,80 390,104 440,110 500,96 560,82 640,66"/>
+    <g font-size="10" font-weight="700">
+      <circle cx="60" cy="70" r="3.5" fill="#16a34a"/><text x="66" y="84" fill="#166534">excitement</text>
+      <circle cx="170" cy="20" r="3.5" fill="#16a34a"/><text x="178" y="16" fill="#166534">"I'm a genius" → bigger size</text>
+      <circle cx="280" cy="58" r="3.5" fill="#f59e0b"/><text x="288" y="54" fill="#b45309">"it'll come back"</text>
+      <circle cx="390" cy="104" r="3.5" fill="#dc2626"/><text x="300" y="118" fill="#991b1b">panic: sells the bottom</text>
+      <circle cx="500" cy="96" r="3.5" fill="#64748b"/><text x="462" y="82" fill="#475569">"never again"</text>
+      <circle cx="640" cy="66" r="3.5" fill="#64748b"/><text x="634" y="56" text-anchor="end" fill="#475569">hope: starts over</text>
+    </g>
+  </svg>
+
+  <div class="two" style="margin-top:4mm">
+    <div class="warn"><b>The proof is public.</b> In Europe, brokers must show what share of their clients' CFD accounts lose
+      money. The number is usually <b>between 70% and 80%</b>.</div>
+    <div class="tip"><b>The good news:</b> what beats most traders isn't intelligence. It's habits, and habits can be
+      <b>trained</b>. This chapter shows how.</div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">For your next 10 demo trades, write <b>one word</b> for how you feel just before you click (calm, bored, nervous, excited, angry). After each trade, write: did I follow every rule? After 10 trades, compare the words next to the broken rules.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Psychology</b> how feelings drive trades</span>
+    <span class="chip"><b>Discipline</b> following rules when it's hard</span>
+    <span class="chip"><b>Edge</b> lost by not following it</span>
+  </div>
+  <div class="remember"><b>Remember:</b> a good strategy in the hands of an emotional trader is a <b>losing</b> strategy. Your
+  biggest edge isn't on the chart. It's sitting in your chair.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: The five emotions that empty accounts →</span></div>
+</div>
+
+<div class="page" id="p46">
+  <div class="top"><span><b>Chapter 7</b> &nbsp;·&nbsp; You, the trader</span><span class="num">46</span></div>
+  <h1>The five emotions that empty accounts</h1>
+  <p class="lead">You can't switch feelings off, and you don't need to. You need to <b>recognise</b> each one the moment it
+  shows up, and have a rule ready that takes the decision out of its hands.</p>
+
+  <div class="emo">
+    <div class="card"><span class="tag" style="background:#7c3aed">FEAR</span><h3>"What if it goes wrong?"</h3>
+      <p><b>Looks like:</b> skipping a valid setup after losses; closing winners at +$3 "to be safe".</p>
+      <div class="ex"><b>Fix:</b> small risk (if a loss doesn't hurt, fear stays quiet), and orders with SL and TP set at the broker.</div></div>
+    <div class="card"><span class="tag" style="background:#16a34a">GREED</span><h3>"This one is a sure thing"</h3>
+      <p><b>Looks like:</b> doubling the size, removing the target, adding to a winner far from plan.</p>
+      <div class="ex"><b>Fix:</b> size from the calculator, every time (page 26). There are no sure things.</div></div>
+    <div class="card"><span class="tag" style="background:#f59e0b">HOPE</span><h3>"It'll come back"</h3>
+      <p><b>Looks like:</b> moving the stop further away, averaging down, holding a loser for days.</p>
+      <div class="ex"><b>Fix:</b> the stop is set before the entry and only ever moves toward profit (page 19).</div></div>
+    <div class="card"><span class="tag" style="background:#dc2626">ANGER</span><h3>"I'll get it back now"</h3>
+      <p><b>Looks like:</b> a revenge trade straight after a loss, bigger and without a setup.</p>
+      <div class="ex"><b>Fix:</b> after 2 losses in a row, a 15-minute break away from the screen (page 48).</div></div>
+    <div class="card"><span class="tag" style="background:#2563eb">FOMO</span><h3>"It's leaving without me"</h3>
+      <p><b>Looks like:</b> chasing a candle that already moved $20, entering far from the level.</p>
+      <div class="ex"><b>Fix:</b> no level, no trade. Another setup always comes; missing one costs nothing.</div></div>
+    <div class="card" style="background:#0f172a;border-color:#0f172a;color:#fff"><span class="tag" style="background:#fbbf24;color:#0f172a">ALL FIVE</span><h3 style="color:#fff">One root</h3>
+      <p style="color:#cbd5e1">Each one makes you <b style="color:#fff">change the plan during the trade</b>. The plan was made calm;
+      the change is made by the emotion. The plan wins.</p></div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Add a column "<b>emotion</b>" to your journal (page 44). For every trade, write which of the five you felt
+  most, even on winners. After 20 trades, count: which one costs you the most R?</div>
+
+  <h2>Before every click: the 10-second check</h2>
+  <div class="check" style="grid-template-columns:1fr">
+    <div><b>1.</b> Is this setup <b>written in my plan</b>, and do I have the entry, stop, target and size?</div>
+    <div><b>2.</b> Would I take this exact trade if my last trade had been a <b>winner</b>?</div>
+    <div><b>3.</b> If it hits the stop, will I be <b>fine</b>, without wanting to win it back?</div>
+    <div>Three times yes: click. One no: <b>hands off</b>, and write down which emotion it was.</div>
+  </div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>FOMO</b> fear of missing out</span>
+    <span class="chip"><b>Revenge trade</b> trading to win back</span>
+    <span class="chip"><b>Chasing</b> entering late, far from a level</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the feeling is not the problem. <b>Acting on it</b> is. Name it, then follow the rule
+  you wrote for exactly this moment.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Why losing hurts so much →</span></div>
+</div>
+
+<div class="page" id="p47">
+  <div class="top"><span><b>Chapter 7</b> &nbsp;·&nbsp; You, the trader</span><span class="num">47</span></div>
+  <h1>Why losing hurts so much</h1>
+  <p class="lead">Psychologists Daniel Kahneman and Amos Tversky found that losing hurts about <b>twice as much</b> as the
+  same gain feels good. Your brain was built for survival, not for trading, and this one fact explains most bad habits.</p>
+
+  <div class="two">
+    <div class="card long"><span class="tag">WINNING TRADE</span><h3>You close it too early</h3><p>The good feeling is right there:
+      grab it before it disappears. Result: <b>small wins</b>.</p></div>
+    <div class="card short"><span class="tag">LOSING TRADE</span><h3>You hold it too long</h3><p>Closing makes the pain real. As long
+      as it's open, it "isn't a loss yet". Result: <b>big losses</b>.</p></div>
+  </div>
+  <p class="s" style="margin-top:2mm">Small wins plus big losses is the exact opposite of a good R:R (page 27). Your instinct
+  builds a losing strategy on its own.</p>
+
+  <h2>10 trades of a strategy that works</h2>
+  <div class="seq">
+    <div class="l">−1R<small>−1</small></div><div class="l">−1R<small>−2</small></div><div class="l">−1R<small>−3</small></div>
+    <div class="w">+2R<small>−1</small></div><div class="l">−1R<small>−2</small></div><div class="w">+2R<small>0</small></div>
+    <div class="l">−1R<small>−1</small></div><div class="l">−1R<small>−2</small></div><div class="w">+2R<small>0</small></div>
+    <div class="w">+2R<small>+2</small></div>
+  </div>
+  <div class="seqnote">
+    <span style="grid-column:3">↑ "This doesn't work. I'll change it."</span>
+    <span style="grid-column:8">↑ "One more loss and I quit."</span>
+  </div>
+  <p class="s">Small number = running total. Wins 4 of 10 at 1 : 2, ends <b>+2R</b>. The urge to quit was strongest exactly
+  <b>before</b> the strategy paid. Quit at trade 3 or 8, and you lock in the loss and miss the recovery.</p>
+
+  <h2>How to make losses hurt less</h2>
+  <div class="check" style="grid-template-columns:1fr">
+    <div><b>Think in R, not in money.</b> "−1R" is a planned business cost. "−$100" feels like a slap.</div>
+    <div><b>Judge 20 trades, never 1.</b> One trade is random. The edge only shows in a series (page 28).</div>
+    <div><b>Hide the money.</b> Many platforms can show profit in points or pips instead of dollars. Try it.</div>
+    <div><b>Expect the streak.</b> With 40% wins, 5 losses in a row will happen. When it does, it's normal, not a signal.</div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Draw your last 20 trades as a row of red and green boxes, like the one above, with the running total. Mark where you <b>wanted to quit</b> or change the strategy. What happened in the 5 trades after that point?</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Loss aversion</b> losses hurt twice as much</span>
+    <span class="chip"><b>Losing streak</b> normal, expected</span>
+    <span class="chip"><b>Thinking in R</b> risk units, not $</span>
+  </div>
+  <div class="remember"><b>Remember:</b> losses are the <b>cost of doing business</b>, like rent for a shop. Pay them small, pay
+  them on time, and never let one turn into a crisis.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Tilt and your circuit breakers →</span></div>
+</div>
+
+<div class="page" id="p48">
+  <div class="top"><span><b>Chapter 7</b> &nbsp;·&nbsp; You, the trader</span><span class="num">48</span></div>
+  <h1>Tilt and your circuit breakers</h1>
+  <p class="lead"><b>Tilt</b> is the state where emotion has taken over: you know the rules, and you break them anyway. It
+  doesn't announce itself. You need to catch it <b>early</b>, and have breakers that trip automatically.</p>
+
+  <h2>Your tilt meter: where are you right now?</h2>
+  <div class="tilt">
+    <div style="background:#16a34a"><b>1 Calm</b>following the plan, patient, OK with any result</div>
+    <div style="background:#84cc16"><b>2 Bit tense</b>after a loss, but still sticking to the rules</div>
+    <div style="background:#f59e0b"><b>3 Irritated</b>"I need to make it back", checking P/L often</div>
+    <div style="background:#ea580c"><b>4 Angry</b>thinking about bigger size, looser setups</div>
+    <div style="background:#dc2626"><b>5 Tilt</b>clicking without a plan, ignoring stops</div>
+  </div>
+  <div class="tiltrule"><span>trade normally</span><span class="mid">at 3: 15-minute break</span><span class="end">at 4: done for today</span></div>
+
+  <h2>The early warning signs</h2>
+  <div class="three">
+    <div class="card"><span class="tag">BODY</span><h3>You feel it first</h3><p>Fast heartbeat, tight jaw, leaning toward the screen,
+      shallow breathing.</p></div>
+    <div class="card"><span class="tag">THOUGHTS</span><h3>You hear it next</h3><p>"I need it back." "Just this once." "The market is
+      against me." "I can't end red."</p></div>
+    <div class="card"><span class="tag">ACTIONS</span><h3>Then you do it</h3><p>Lower timeframe, bigger size, no stop, a trade with no
+      written reason.</p></div>
+  </div>
+
+  <h2>Circuit breakers: decide them now, as "if, then"</h2>
+  <table class="t">
+    <tr><th>If…</th><th>…then I</th></tr>
+    <tr><td>I lose 2 trades in a row</td><td>stand up and walk for 15 minutes. No screen.</td></tr>
+    <tr><td>I hit my daily loss limit (page 31)</td><td>close the trading app, write the journal, and I'm done for today.</td></tr>
+    <tr><td>I think "I need to make it back"</td><td>that's tilt level 3: break first, then re-read my plan.</td></tr>
+    <tr><td>I want to close a winner early</td><td>take my hands off the mouse. The target is already set at the broker.</td></tr>
+    <tr><td>I'm tired, ill, drunk or upset before I start</td><td>don't trade today. The market is open again tomorrow.</td></tr>
+  </table>
+
+  <h2>Try it now</h2>
+  <div class="tip">Write your five "if, then" rules on a card and stick it under your screen, next to your max risk note
+  (page 25). Before each session, rate yourself 1 to 5 on the tilt meter. Above 2? Don't start.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Tilt</b> emotion in control</span>
+    <span class="chip"><b>Circuit breaker</b> an automatic stop</span>
+    <span class="chip"><b>If-then plan</b> a decision made in advance</span>
+  </div>
+  <div class="remember"><b>Remember:</b> you can't think your way out of tilt while you're in it. That's why the breaker is
+  decided <b>today</b>, by the calm you, for the angry you.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Process over outcome →</span></div>
+</div>
+
+<div class="page" id="p49">
+  <div class="top"><span><b>Chapter 7</b> &nbsp;·&nbsp; You, the trader</span><span class="num">49</span></div>
+  <h1>Process over outcome</h1>
+  <p class="lead">A single trade's result is mostly <b>luck</b>. Whether you followed your rules is fully <b>yours</b>. Judge
+  yourself on what you control, and the results follow on their own.</p>
+
+  <h2>Every trade lands in one of four boxes</h2>
+  <div class="matrix">
+    <div class="ax"></div><div class="ax">Trade <b class="g">won</b></div><div class="ax">Trade <b class="r">lost</b></div>
+    <div class="ax side">Followed<br>the <b>rules</b></div>
+    <div class="cell good"><b>Deserved win</b>Do it again. Exactly like this.</div>
+    <div class="cell okay"><b>Good loss</b>Bad luck, not a mistake. Change nothing. This is a <i style="font-style:normal;font-weight:700">good trade</i>.</div>
+    <div class="ax side">Broke<br>the <b>rules</b></div>
+    <div class="cell danger"><b>Dangerous win</b>Lucky. The worst box: it teaches you that breaking rules pays. It will cost you later.</div>
+    <div class="cell bad"><b>Deserved loss</b>The lesson is clear. Write it down, and add a rule if needed.</div>
+  </div>
+
+  <h2>Grade every trade, not its money</h2>
+  <table class="t">
+    <tr><th>Grade</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td class="g">A</td><td>every rule followed, entry, stop, size and exit</td><td>stopped out at −1R: still an <b>A</b></td></tr>
+    <tr><td>B</td><td>small slip that didn't change the risk</td><td>entered $1 late, waited for the candle close</td></tr>
+    <tr><td class="r">F</td><td>a rule broken: size, stop, no setup, news</td><td>won +3R on a revenge trade: still an <b>F</b></td></tr>
+  </table>
+  <p class="s" style="margin-top:1.5mm">Goal for your first year: <b>90% A trades</b>. Not a profit number. The profit comes from the A's.</p>
+
+  <h2>Habits of traders who last</h2>
+  <div class="two">
+    <ul class="l">
+      <li><b>Patience:</b> most of trading is waiting. No setup is a good day too.</li>
+      <li><b>Same routine</b> every day (page 40): same time, same checks.</li>
+      <li><b>Small size</b> so that no single trade matters.</li>
+    </ul>
+    <ul class="l">
+      <li><b>Only money you can lose.</b> Never rent, bills or borrowed money: fear of losing it guarantees mistakes.</li>
+      <li><b>Sleep, exercise, breaks.</b> A tired brain takes worse trades.</li>
+      <li><b>Journal and review</b> every week (page 44).</li>
+    </ul>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Grade your last 10 trades A, B or F, without looking at the result first. Then add up the R of the A trades and of the F trades separately. Which pile made money?</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Process</b> how you traded</span>
+    <span class="chip"><b>Outcome</b> what the trade made</span>
+    <span class="chip"><b>A trade</b> all rules followed</span>
+  </div>
+  <div class="remember"><b>Remember:</b> a <b>good loss</b> is better than a <b>bad win</b>. Do the right thing a thousand times,
+  and the money takes care of itself.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Ten classic beginner mistakes →</span></div>
+</div>
+
+<div class="page" id="p50">
+  <div class="top"><span><b>Chapter 7</b> &nbsp;·&nbsp; You, the trader</span><span class="num">50</span></div>
+  <h1>Ten classic beginner mistakes</h1>
+  <p class="lead">Almost every blown account has the same story, and almost every line of it is an <b>emotion</b> dressed up as a
+  decision. Read this page again every month.</p>
+
+  <table class="t">
+    <tr><th>#</th><th>Mistake</th><th>The feeling behind it</th><th>The fix</th><th>Page</th></tr>
+    <tr><td>1</td><td><b>No stop loss</b></td><td>hope: "it'll come back"</td><td>a stop on every trade, set at the broker</td><td>19</td></tr>
+    <tr><td>2</td><td><b>Risking too much</b></td><td>greed, impatience</td><td>1% or less per trade</td><td>25</td></tr>
+    <tr><td>3</td><td><b>Moving the stop further</b></td><td>hope, fear of the loss</td><td>stops only move toward profit</td><td>19</td></tr>
+    <tr><td>4</td><td><b>Revenge trading</b></td><td>anger</td><td>2 losses = 15-min break; daily limit</td><td>48</td></tr>
+    <tr><td>5</td><td><b>Overtrading</b></td><td>boredom, FOMO</td><td>max trades per day; no setup, no trade</td><td>31</td></tr>
+    <tr><td>6</td><td><b>Averaging down, grids</b></td><td>hope, pride</td><td>add to winners only, never to losers</td><td>23</td></tr>
+    <tr><td>7</td><td><b>Strategy hopping</b></td><td>impatience after a few losses</td><td>one strategy, 100 trades, then judge</td><td>39</td></tr>
+    <tr><td>8</td><td><b>Trading the news spike</b></td><td>excitement, FOMO</td><td>flat 15 min around red news</td><td>36</td></tr>
+    <tr><td>9</td><td><b>Going live too soon</b></td><td>impatience, overconfidence</td><td>backtest, demo, small live, then normal</td><td>43</td></tr>
+    <tr><td>10</td><td><b>Buying the dream</b></td><td>hope for a shortcut</td><td>test every signal, course or robot yourself</td><td>41</td></tr>
+  </table>
+
+  <h2>About number 10</h2>
+  <div class="two">
+    <div class="warn"><b>Red flags:</b> "guaranteed", "95% win rate", screenshots of profit without a full history, pressure to
+      join "today only", lifestyle photos instead of results. Anyone who sells a sure way to get rich would be using it instead.</div>
+    <div class="tip"><b>Green flags:</b> a full track record including the losing months, clear rules you can test yourself, honest
+      talk about drawdowns, and no promise of a number.</div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Go through your last 20 demo trades with this list. Put a mark next to every mistake you made, and how much R it
+  cost. Your top one is the only thing to fix this month.</div>
+
+  <div class="warn" style="margin-top:3mm"><b>Notice the pattern:</b> every one of the ten mistakes has a feeling behind it, and every fix is a <b>rule decided in advance</b>. That's the whole method of this chapter: you don't beat emotions with willpower, you beat them with decisions made while you're calm.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Blown account</b> lost (almost) everything</span>
+    <span class="chip"><b>Overtrading</b> too many trades</span>
+    <span class="chip"><b>Track record</b> full honest history</span>
+  </div>
+  <div class="remember"><b>Remember:</b> you don't need to be brilliant to succeed at trading. You need to <b>stop making these ten
+  mistakes</b>. Most people never do.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Your first 12 months →</span></div>
+</div>
+
+<div class="page" id="p51">
+  <div class="top"><span><b>Chapter 7</b> &nbsp;·&nbsp; You, the trader</span><span class="num">51</span></div>
+  <h1>Your first 12 months</h1>
+  <p class="lead">Treat the first year as <b>school</b>, not as a job. The goal isn't to get rich: it's to still be here, with
+  your account and your confidence, and a method you've proven to yourself.</p>
+
+  <div class="road">
+    <div><span class="tag">MONTHS 1–2</span><b>Learn</b>Chapters 1–5. Demo account. Watch one market every day; mark levels; no pressure.</div>
+    <div><span class="tag">MONTHS 3–4</span><b>Build and test</b>Write one strategy (page 39). Backtest 100 trades (page 41). Write your plan (page 40).</div>
+    <div><span class="tag">MONTHS 5–6</span><b>Demo, for real</b>Trade it live on demo, 30–50 trades. Journal everything. Goal: 90% A trades.</div>
+    <div><span class="tag">MONTHS 7–9</span><b>Small live</b>Real money you can lose, 0.25% risk. Watch your emotions change: this is the real test.</div>
+    <div class="you"><span class="tag">MONTHS 10–12</span><b>Grow slowly</b>If the numbers hold (page 43): 0.5% risk. Monthly deposits into your own fund (page 33).</div>
+  </div>
+
+  <h2>Measure progress the right way</h2>
+  <table class="t">
+    <tr><th>Instead of asking…</th><th>…ask</th></tr>
+    <tr><td>How much did I make this month?</td><td>What % of my trades were A trades?</td></tr>
+    <tr><td>Did I win today?</td><td>Did I stop when my rules said stop?</td></tr>
+    <tr><td>What's the best new strategy?</td><td>Do I have 100 trades of proof for my current one?</td></tr>
+    <tr><td>How do I get rich faster?</td><td>How do I make sure I'm still here next year?</td></tr>
+  </table>
+
+  <h2>An honest word to finish</h2>
+  <div class="two">
+    <div class="warn">Most people who try trading lose money and quit, usually in the first year, usually because of the mistakes
+      on page 50. It's hard, and anyone who tells you otherwise is selling something.</div>
+    <div class="tip">The ones who make it are rarely the smartest. They kept risk small, followed their rules, kept a journal, and
+      stayed long enough for the skill to grow. <b>You now know how.</b></div>
+  </div>
+
+  <h2>Your promise to yourself</h2>
+  <div class="worksheet promise">
+    <div>I risk at most <b>___%</b> per trade and stop for the day at <b>$____</b>.</div><div></div>
+    <div>I follow my written plan, and change it only outside trading hours.</div><div></div>
+    <div>I journal every trade and review every Friday.</div><div></div>
+    <div>When I'm at tilt level 3 or higher, I stop. No exceptions.</div><div></div>
+    <div>Signed: _________________________________</div><div class="line">date</div>
+  </div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Roadmap</b> the steps in order</span>
+    <span class="chip"><b>Survival</b> the first goal</span>
+    <span class="chip"><b>Consistency</b> same process, every day</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the market will be open tomorrow, next month and next year. Your only job in year one is
+  to <b>still be here</b> when you're good enough to take its money.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Glossary and checklist →</span></div>
+</div>
+<div class="nav"><a href="index.html">Contents</a> &nbsp;·&nbsp; <a href="chapter-6.html">← Strategy and testing</a> &nbsp;·&nbsp; <span class="here">Chapter 7: You, the trader</span> &nbsp;·&nbsp; <a href="reference.html">Glossary and checklist →</a> &nbsp;·&nbsp; <a href="TradingFromZero.pdf">Download PDF</a></div>
+<script>
+  function fit() { var z = Math.min(1, (document.documentElement.clientWidth - 12) / 794);
+    document.querySelectorAll('.page').forEach(function (p) { p.style.zoom = z; }); }
+  window.addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>

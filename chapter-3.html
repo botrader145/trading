@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading from Zero · Chapter 3: The trade</title>
+<link rel="stylesheet" href="book.css">
+</head>
+<body>
+<div class="nav"><a href="index.html">Contents</a> &nbsp;·&nbsp; <a href="chapter-2.html">← Reading the chart</a> &nbsp;·&nbsp; <span class="here">Chapter 3: The trade</span> &nbsp;·&nbsp; <a href="chapter-4.html">Risk management →</a> &nbsp;·&nbsp; <a href="TradingFromZero.pdf">Download PDF</a></div>
+<div class="page" id="p15">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">15</span></div>
+  <h1>Anatomy of a trade</h1>
+  <p class="lead">Every trade has <b>three prices</b>, and you decide all three <b>before</b> you click: where you get
+  in (<b>entry</b>), where you admit you were wrong (<b>stop loss</b>), and where you take the money (<b>take profit</b>).</p>
+
+  <svg viewBox="0 0 640 230" style="width:100%;height:62mm">
+    <rect x="300" y="20" width="320" height="80" fill="#dcfce7"/>
+    <rect x="300" y="100" width="320" height="40" fill="#fee2e2"/>
+    <line x1="300" y1="20" x2="620" y2="20" stroke="#16a34a" stroke-width="2"/>
+    <line x1="300" y1="100" x2="620" y2="100" stroke="#0f172a" stroke-width="2.5"/>
+    <line x1="300" y1="140" x2="620" y2="140" stroke="#dc2626" stroke-width="2"/>
+    <g font-size="12.5" font-weight="800"><text x="612" y="14" text-anchor="end" fill="#166534">TAKE PROFIT 3,670</text>
+      <text x="612" y="94" text-anchor="end" fill="#0f172a">ENTRY 3,650</text><text x="612" y="158" text-anchor="end" fill="#991b1b">STOP LOSS 3,640</text></g>
+    <g font-size="11" fill="#166534"><text x="312" y="62">reward: $20 × 10 oz = +$200</text></g>
+    <g font-size="11" fill="#991b1b"><text x="420" y="125">risk: $10 × 10 oz = −$100</text></g>
+    <polyline fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" points="10,170 50,150 80,160 120,128 150,140 190,112 220,124 260,108 300,100"/>
+    <polyline fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="0" points="300,100 340,118 370,106 410,80 440,92 480,60 510,70 550,34 580,24"/>
+    <circle cx="300" cy="100" r="6" fill="#0f172a"/><circle cx="580" cy="22" r="6" fill="#16a34a"/>
+    <text x="10" y="210" font-size="10.5" fill="#64748b">Buy 0.10 lot of gold (10 oz). The trade is over when price touches the green line or the red line, whichever comes first.</text>
+  </svg>
+
+  <div class="three">
+    <div class="card"><span class="tag" style="background:#0f172a">ENTRY</span><h3>Where you get in</h3><p>A price with a
+      <b>reason</b>: a level, a pattern, a retest. Not "it's moving, quick!" (page 18).</p></div>
+    <div class="card short"><span class="tag">STOP LOSS · SL</span><h3>Where you were wrong</h3><p>The price where your reason
+      no longer holds. The broker closes you there <b>automatically</b> (page 19).</p></div>
+    <div class="card long"><span class="tag">TAKE PROFIT · TP</span><h3>Where you get paid</h3><p>Usually the <b>next level</b>
+      in your direction. One target, or several (page 20).</p></div>
+  </div>
+
+  <h2>Risk to reward: 1 to 2</h2>
+  <div class="money">
+    <div>You risk<span class="big r">$100</span>the distance to your stop × your size</div>
+    <div>to make<span class="big g">$200</span>the distance to your target × your size</div>
+    <div>Reward ÷ risk<span class="big">1 : 2</span>win only 4 trades in 10 and you still make money</div>
+  </div>
+
+  <h2>Try it now: write the plan before you click</h2>
+  <div class="tip">For your next demo trade, write one line first: <b>"Buy gold at 3,650 because ___. Stop 3,640, target 3,670,
+  0.10 lot."</b> If you can't fill the blank, there is no trade. In MT5 you can type the SL and TP into the order window, so they
+  are at the broker from the first second.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Entry</b> the price you get in</span>
+    <span class="chip"><b>SL</b> stop loss: automatic exit at a loss</span>
+    <span class="chip"><b>TP</b> take profit: automatic exit at a profit</span>
+    <span class="chip"><b>R:R</b> reward compared to risk</span>
+  </div>
+  <div class="remember"><b>Remember:</b> a trade without a stop loss is not a trade, it's a hope. Decide the <b>three prices</b>
+  first; the size comes from the stop (Chapter 4).</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Order types →</span></div>
+</div>
+
+<div class="page" id="p16">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">16</span></div>
+  <h1>Order types</h1>
+  <p class="lead">You can get in <b>right now</b> (a market order) or leave an order <b>waiting</b> at a price (a pending order).
+  Pending orders come in two flavours: <b>limit</b> waits for a <b>better</b> price, <b>stop</b> waits for a <b>breakout</b>.</p>
+
+  <div class="two" style="align-items:center">
+    <svg viewBox="0 0 330 250" style="width:100%;height:68mm">
+      <line x1="150" y1="10" x2="150" y2="240" stroke="#e2e8f0" stroke-width="2"/>
+      <rect x="20" y="115" width="260" height="20" rx="4" fill="#0f172a"/><text x="150" y="129.5" font-size="11.5" font-weight="800" fill="#fff" text-anchor="middle">PRICE NOW 3,650</text>
+      <rect x="20" y="22" width="125" height="36" rx="5" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+      <text x="82" y="37" font-size="11" font-weight="800" fill="#991b1b" text-anchor="middle">SELL LIMIT 3,665</text><text x="82" y="51" font-size="9.5" fill="#991b1b" text-anchor="middle">sell higher, expect a drop</text>
+      <rect x="160" y="62" width="125" height="36" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+      <text x="222" y="77" font-size="11" font-weight="800" fill="#166534" text-anchor="middle">BUY STOP 3,660</text><text x="222" y="91" font-size="9.5" fill="#166534" text-anchor="middle">buy if it breaks up</text>
+      <rect x="20" y="152" width="125" height="36" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+      <text x="82" y="167" font-size="11" font-weight="800" fill="#166534" text-anchor="middle">BUY LIMIT 3,640</text><text x="82" y="181" font-size="9.5" fill="#166534" text-anchor="middle">buy cheaper, expect a bounce</text>
+      <rect x="160" y="196" width="125" height="36" rx="5" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+      <text x="222" y="211" font-size="11" font-weight="800" fill="#991b1b" text-anchor="middle">SELL STOP 3,635</text><text x="222" y="225" font-size="9.5" fill="#991b1b" text-anchor="middle">sell if it breaks down</text>
+      <text x="302" y="70" font-size="10" fill="#64748b" transform="rotate(90 302 70)">above price</text>
+      <text x="302" y="170" font-size="10" fill="#64748b" transform="rotate(90 302 170)">below price</text>
+    </svg>
+    <div>
+      <div class="tip"><b>The trick to remember them:</b><br>
+      <b>Limit</b> = "I want a <b>better</b> price than now": buy lower, sell higher. You bet that price <b>comes back</b>.<br><br>
+      <b>Stop</b> = "only if it <b>keeps going</b>": buy higher, sell lower. You bet that a break <b>continues</b>.</div>
+      <p class="s" style="margin-top:2.5mm">Fun fact: your <b>take profit</b> is a limit order and your <b>stop loss</b> is a stop
+      order. That's why a TP fills at your price, and an SL can fill a bit worse in a fast market.</p>
+    </div>
+  </div>
+
+  <h2>What each order does</h2>
+  <table class="t">
+    <tr><th>Order</th><th>Fills</th><th>Good</th><th>Watch out</th></tr>
+    <tr><td>Market</td><td>now, at the ask (buy) or bid (sell)</td><td>you're in for sure</td><td>slippage in fast markets</td></tr>
+    <tr><td>Limit</td><td>at your price or better</td><td>exact price, no chasing</td><td>price may never come back: no fill</td></tr>
+    <tr><td>Stop</td><td>becomes a market order when touched</td><td>catches breakouts while you're away</td><td>fills worse on spikes; fake breaks</td></tr>
+    <tr><td>Stop limit</td><td>a stop that fills only up to a limit price</td><td>no bad fills on spikes</td><td>can skip the move completely</td></tr>
+  </table>
+
+  <h2>Try it now</h2>
+  <div class="tip">On demo, place a <b>buy limit</b> $5 under the gold price and a <b>buy stop</b> $5 above it, both 0.01 lot.
+  Watch which one fills first. In MT5: New Order (F9) → Type: <b>Pending Order</b>. Delete the other one when the first fills.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Market order</b> in now, at the current price</span>
+    <span class="chip"><b>Pending order</b> waits for a price</span>
+    <span class="chip"><b>Limit</b> a better price</span>
+    <span class="chip"><b>Stop</b> a breakout price</span>
+    <span class="chip"><b>Fill</b> when the order executes</span>
+  </div>
+  <div class="remember"><b>Remember:</b> limit = <b>better</b> price, stop = <b>breakout</b> price. And pending orders don't
+  forget: delete the ones you no longer want, or one day they fill when you don't expect it.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Lots, pips and points →</span></div>
+</div>
+
+<div class="page" id="p17">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">17</span></div>
+  <h1>Lots, pips and points</h1>
+  <p class="lead">To know what a trade can win or lose, you need one formula. It works for every market:</p>
+
+  <div class="formula">profit or loss = <span>price move</span> × <span>size of 1 lot</span> × <span>number of lots</span></div>
+
+  <h2>What one lot is</h2>
+  <table class="t">
+    <tr><th>Market</th><th>1 lot =</th><th>Smallest step</th><th>$1 move (or 1 pip) with 1 lot</th><th>with 0.01 lot</th></tr>
+    <tr><td>Gold (XAUUSD)</td><td>100 ounces</td><td>$0.01</td><td>$1 move = <b>$100</b></td><td>$1</td></tr>
+    <tr><td>EURUSD</td><td>100,000 euros</td><td>0.00001</td><td>1 pip (0.0001) = <b>$10</b></td><td>$0.10</td></tr>
+    <tr><td>US500 (CFD)</td><td>depends on the broker</td><td>0.1 point</td><td>1 point = <b>$1, $10 or $50</b></td><td>check the symbol</td></tr>
+    <tr><td>S&amp;P futures</td><td>ES: $50 per point · MES: $5</td><td>0.25 point</td><td>1 point = <b>$50</b> (ES)</td><td>MES = 1 point $5</td></tr>
+  </table>
+  <p class="s" style="margin-top:2mm">On gold, people use "pips" in different ways (some mean $0.10, some $0.01). <b>Talk in dollars of
+  price move</b> instead: "a $10 move", never "100 pips". MT5 counts in <b>points</b> = the smallest step (gold: $0.01).</p>
+
+  <h2>Three worked examples</h2>
+  <div class="three">
+    <div class="card"><span class="tag">GOLD</span><h3>0.25 lot, $12 move</h3><p>12 × 100 oz × 0.25</p>
+      <div class="ex">= <b class="g">$300</b></div></div>
+    <div class="card"><span class="tag">EURUSD</span><h3>0.50 lot, 20 pips</h3><p>20 pips × $10 × 0.50</p>
+      <div class="ex">= <b class="g">$100</b></div></div>
+    <div class="card"><span class="tag">MES FUTURES</span><h3>2 contracts, 15 points</h3><p>15 × $5 × 2</p>
+      <div class="ex">= <b class="g">$150</b></div></div>
+  </div>
+
+  <h2>Find the size of a lot in your app</h2>
+  <div class="tip">In <b>MT5</b>: Market Watch → right-click the symbol → <b>Specification</b>. Look for <b>Contract size</b>
+  (gold: 100) and <b>Minimal volume</b> (often 0.01). Two brokers can have a different US500, so check every new symbol before
+  your first trade. It takes ten seconds and prevents a trade 10 times bigger than you meant.</div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Work it out before you look: <b>0.05 lot of gold, price moves $30 against you.</b> How much did you lose?
+  (Answer: 30 × 100 × 0.05 = $150.) Then do it for your own market and your usual size.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Lot</b> standard trade size</span>
+    <span class="chip"><b>Contract size</b> what one lot holds</span>
+    <span class="chip"><b>Pip</b> 0.0001 in most forex pairs</span>
+    <span class="chip"><b>Point</b> the smallest price step</span>
+    <span class="chip"><b>Tick</b> smallest futures step</span>
+  </div>
+  <div class="remember"><b>Remember:</b> before every trade, say the loss <b>in dollars</b>: "If my stop is hit, I lose $___."
+  If you can't say it, you don't know your size.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: The entry →</span></div>
+</div>
+
+<div class="page" id="p18">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">18</span></div>
+  <h1>The entry: wait for it</h1>
+  <p class="lead">Beginners think trading is about clicking fast. It's the opposite: a good entry is mostly <b>waiting</b>
+  for price to come to <b>your</b> place, and then for a candle that says <b>now</b>.</p>
+
+  <h2>Three ways in</h2>
+  <div class="three">
+    <div class="card"><span class="tag">PULLBACK</span><h3>Buy the dip in a trend</h3><p>Uptrend, price dips to support or the
+      moving average, a bullish candle forms. <b>Best for beginners.</b></p></div>
+    <div class="card"><span class="tag">BREAK &amp; RETEST</span><h3>Join the new move</h3><p>Level breaks, price comes back to it,
+      rejection candle (page 12). Safer than buying the break itself.</p></div>
+    <div class="card"><span class="tag" style="background:#f59e0b">REVERSAL</span><h3>Catch the turn</h3><p>Price hits a big level after a
+      long run and rejects it. Bigger reward, <b>lower win rate</b>. Later, not now.</p></div>
+  </div>
+
+  <h2>Why chasing costs you (same stop, different entry)</h2>
+  <div class="two" style="align-items:center">
+    <svg viewBox="0 0 300 180" style="width:100%;height:48mm">
+      <line x1="0" y1="150" x2="300" y2="150" stroke="#dc2626" stroke-width="2"/><text x="296" y="166" font-size="10.5" text-anchor="end" fill="#991b1b" font-weight="700">stop 3,676</text>
+      <line x1="0" y1="22" x2="300" y2="22" stroke="#16a34a" stroke-width="2"/><text x="296" y="16" font-size="10.5" text-anchor="end" fill="#166534" font-weight="700">target 3,708</text>
+      <polyline fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" points="0,140 40,96 70,118 100,106 150,60 190,48 230,30"/>
+      <circle cx="100" cy="106" r="6" fill="#16a34a"/><text x="106" y="126" font-size="10.5" font-weight="700" fill="#166534">planned 3,684</text>
+      <circle cx="190" cy="48" r="6" fill="#dc2626"/><text x="196" y="64" font-size="10.5" font-weight="700" fill="#991b1b">chased 3,695</text>
+    </svg>
+    <table class="t">
+      <tr><th></th><th>Planned</th><th>Chased</th></tr>
+      <tr><td>Entry</td><td>3,684</td><td>3,695</td></tr>
+      <tr><td>Risk to 3,676</td><td>$8</td><td class="r">$19</td></tr>
+      <tr><td>Reward to 3,708</td><td>$24</td><td class="r">$13</td></tr>
+      <tr><td>Risk : reward</td><td class="g">1 : 3</td><td class="r">1 : 0.7</td></tr>
+    </table>
+  </div>
+  <p class="s" style="margin-top:2mm">Same market, same idea, same stop and target. The chaser risks more than twice as much to make
+  half as much. If price left without you, <b>that trade is gone</b>. Another one always comes.</p>
+
+  <h2>The entry checklist: all six, or no trade</h2>
+  <div class="check">
+    <div>☐ I know the <b>trend</b> on the higher timeframe</div><div>☐ Price is at <b>my level</b>, not in the middle</div>
+    <div>☐ A <b>candle</b> confirms (page 9)</div><div>☐ Risk : reward is at least <b>1 : 2</b></div>
+    <div>☐ No big <b>news</b> in the next 15 minutes</div><div>☐ It's inside <b>my trading window</b> (page 14)</div>
+  </div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Pullback</b> a dip in a trend</span>
+    <span class="chip"><b>Chasing</b> entering after the move left</span>
+    <span class="chip"><b>Setup</b> the conditions for your trade</span>
+    <span class="chip"><b>Trigger</b> the candle that says "now"</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the market pays you for <b>patience</b>, not speed. No setup, no trade. Missing a move
+  costs you nothing; chasing it costs real money.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: The stop loss →</span></div>
+</div>
+
+<div class="page" id="p19">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">19</span></div>
+  <h1>The stop loss</h1>
+  <p class="lead">The stop loss is the price where your trade idea is <b>proven wrong</b>. It is not "the most I can stand to lose":
+  it belongs where the chart says you were wrong. Your <b>size</b> then makes that loss small (Chapter 4).</p>
+
+  <svg viewBox="0 0 640 190" style="width:100%;height:52mm">
+    <polyline fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" points="10,60 60,110 100,92 140,150 175,120 205,132 230,112 262,147 300,96 340,104 380,72 420,86 460,48 510,62 560,30 620,14"/>
+    <circle cx="205" cy="132" r="6" fill="#0f172a"/><text x="205" y="108" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">entry</text><circle cx="262" cy="147" r="7" fill="none" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="120" y1="142" x2="620" y2="142" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="620" y="137" font-size="10.5" text-anchor="end" font-weight="700" fill="#b45309">BAD: too tight, inside the noise. The wick takes it out.</text>
+    <line x1="120" y1="166" x2="620" y2="166" stroke="#16a34a" stroke-width="2.5"/>
+    <text x="620" y="182" font-size="10.5" text-anchor="end" font-weight="700" fill="#166534">GOOD: under the swing low + a buffer. Price must break the low to hit it.</text>
+    <circle cx="140" cy="150" r="5" fill="#0f172a"/><text x="140" y="40" font-size="10" text-anchor="middle" fill="#64748b">swing low ↓</text>
+    <line x1="140" y1="44" x2="140" y2="140" stroke="#cbd5e1" stroke-dasharray="2 3"/>
+  </svg>
+
+  <h2>Where it goes</h2>
+  <table class="t">
+    <tr><th>Your entry</th><th>Stop goes</th><th>Why</th></tr>
+    <tr><td>Buy at support</td><td>under the support zone</td><td>if support breaks, the reason is gone</td></tr>
+    <tr><td>Buy a pullback in an uptrend</td><td>under the last higher low</td><td>a lower low ends the uptrend (page 10)</td></tr>
+    <tr><td>Break and retest</td><td>on the other side of the retest candle</td><td>back inside = fakeout (page 12)</td></tr>
+    <tr><td>Any of these</td><td>+ a buffer: the spread and a bit more (¼ to ½ of the ATR)</td><td>wicks often poke just past obvious levels</td></tr>
+  </table>
+
+  <h2>The four stop-loss rules</h2>
+  <div class="two">
+    <div class="tip"><b>1. Set it before, or with, the entry.</b> In the order window, at the broker. A "mental stop" is a stop
+    you will move when it hurts.</div>
+    <div class="tip"><b>2. Never move it further away.</b> Tighter (to lock profit) is fine. Wider means you changed your mind
+    because you're losing.</div>
+    <div class="tip"><b>3. If the right stop is too far, take less size</b>, or skip the trade. Never squeeze the stop to fit your
+    size.</div>
+    <div class="warn"><b>4. A stopped trade is a normal trade.</b> Even good strategies lose 4 to 6 trades in 10. The stop is the
+    price of doing business.</div>
+  </div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Swing low / high</b> the last turning point</span>
+    <span class="chip"><b>Buffer</b> extra room past the level</span>
+    <span class="chip"><b>Stopped out</b> closed by your SL</span>
+    <span class="chip"><b>Hard stop</b> placed at the broker</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the chart decides <b>where</b> the stop goes. You decide <b>how much</b> it costs, with
+  your size. Never the other way round.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Take profit and multiple targets →</span></div>
+</div>
+
+<div class="page" id="p20">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">20</span></div>
+  <h1>Take profit and multiple targets</h1>
+  <p class="lead">A single target is simple: close everything at the next level. Many traders instead <b>split the trade</b>:
+  take some profit early, then let the rest run. You give up a little on the best trades, and win something on many more.</p>
+
+  <svg viewBox="0 0 640 200" style="width:100%;height:54mm">
+    <g stroke-width="1.6"><line x1="60" y1="160" x2="630" y2="160" stroke="#dc2626"/><line x1="60" y1="130" x2="630" y2="130" stroke="#0f172a"/>
+      <line x1="60" y1="100" x2="630" y2="100" stroke="#16a34a" stroke-dasharray="5 4"/><line x1="60" y1="70" x2="630" y2="70" stroke="#16a34a" stroke-dasharray="5 4"/>
+      <line x1="60" y1="20" x2="630" y2="20" stroke="#16a34a" stroke-dasharray="5 4"/></g>
+    <g font-size="10.5" font-weight="700" text-anchor="end"><text x="56" y="164" fill="#991b1b">SL 3,640</text><text x="56" y="134" fill="#0f172a">entry 3,650</text>
+      <text x="56" y="104" fill="#166534">TP1 3,660</text><text x="56" y="74" fill="#166534">TP2 3,670</text><text x="56" y="24" fill="#166534">runner</text></g>
+    <polyline fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round" points="70,130 120,145 170,110 200,118 240,100 290,108 340,70 380,84 440,52 490,62 560,24 620,30"/>
+    <g font-size="10.5" font-weight="800"><circle cx="240" cy="100" r="9" fill="#16a34a"/><text x="240" y="104" fill="#fff" text-anchor="middle">1</text>
+      <circle cx="340" cy="70" r="9" fill="#16a34a"/><text x="340" y="74" fill="#fff" text-anchor="middle">2</text>
+      <circle cx="560" cy="24" r="9" fill="#16a34a"/><text x="560" y="28" fill="#fff" text-anchor="middle">3</text></g>
+    <text x="250" y="120" font-size="10" fill="#166534">close ⅓, stop to entry</text>
+    <text x="350" y="90" font-size="10" fill="#166534">close ⅓</text>
+    <text x="470" y="40" font-size="10" fill="#166534">trail the last ⅓</text>
+  </svg>
+
+  <h2>The plan in numbers: buy 0.30 lot of gold at 3,650, stop 3,640 (risk $300)</h2>
+  <table class="t">
+    <tr><th>Step</th><th>Price</th><th>Action</th><th>Locked in</th></tr>
+    <tr><td>TP1 (1R)</td><td>3,660</td><td>close 0.10 lot (+$100), move the stop to entry (page 21)</td><td class="g">+$100</td></tr>
+    <tr><td>TP2 (2R)</td><td>3,670</td><td>close 0.10 lot (+$200)</td><td class="g">+$300</td></tr>
+    <tr><td>Runner</td><td>trailing</td><td>let 0.10 lot run with a trailing stop (page 22), e.g. out at 3,690 (+$400)</td><td class="g">+$700</td></tr>
+  </table>
+
+  <h2>What happens if price turns around?</h2>
+  <div class="money">
+    <div>Turns before TP1<span class="big r">−$300</span>a normal loss: the full stop</div>
+    <div>Turns after TP1<span class="big g">+$100</span>the rest closes at entry: a small win instead of a loss</div>
+    <div>Turns after TP2<span class="big g">+$300</span>the runner closes at entry, or at its trailing stop</div>
+  </div>
+  <p class="s" style="margin-top:2mm">With one target at 3,670 for the whole 0.30 lot, the same three cases would be −$300, −$300 and
+  +$600. Splitting <b>wins less on the perfect trade</b> and <b>loses less often</b>. Pick one way, and stick to it.</p>
+
+  <h2>Try it now</h2>
+  <div class="tip">On demo, buy <b>0.03 lot</b> of gold with a stop. At +1R, double-click the position, set Volume to <b>0.01</b> and click Close: that's TP1. Then move the stop to entry. Do the same at TP2, and trail the last 0.01.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>TP1, TP2</b> first and second target</span>
+    <span class="chip"><b>Partial close</b> closing part of a position</span>
+    <span class="chip"><b>Runner</b> the part you let run</span>
+    <span class="chip"><b>1R</b> profit equal to your risk</span>
+  </div>
+  <div class="remember"><b>Remember:</b> put targets at <b>levels</b>, not at round dollar amounts. Take something at TP1, protect
+  the rest, and let the market decide how far the runner goes.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Break-even →</span></div>
+</div>
+
+<div class="page" id="p21">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">21</span></div>
+  <h1>Break-even</h1>
+  <p class="lead">Moving your stop to <b>break-even</b> means putting it at your entry price. If price comes back, you get out at
+  zero instead of a loss: a <b>free trade</b>. But "free" has a price, and you need to know it.</p>
+
+  <div class="two">
+    <div class="card long"><span class="tag">WHEN IT SAVES YOU</span>
+      <svg viewBox="0 0 280 120" style="width:100%;height:30mm;margin-top:1.5mm">
+        <line x1="0" y1="70" x2="280" y2="70" stroke="#0f172a" stroke-width="1.6"/><line x1="0" y1="108" x2="280" y2="108" stroke="#dc2626" stroke-width="1.6"/>
+        <polyline fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" points="10,70 60,50 100,30 140,40 180,62 210,72 250,100 275,112"/>
+        <circle cx="210" cy="72" r="6" fill="#16a34a"/><text x="200" y="92" font-size="10" fill="#166534" font-weight="700">out at 0</text>
+        <text x="4" y="86" font-size="9.5" fill="#0f172a">entry = new stop</text><text x="4" y="104" font-size="9.5" fill="#991b1b">old stop</text></svg>
+      <p>Price went up, then fell all the way through your entry. Without break-even: a full loss. With it: <b>zero</b>.</p></div>
+    <div class="card short"><span class="tag">WHEN IT COSTS YOU</span>
+      <svg viewBox="0 0 280 120" style="width:100%;height:30mm;margin-top:1.5mm">
+        <line x1="0" y1="70" x2="280" y2="70" stroke="#0f172a" stroke-width="1.6"/><line x1="0" y1="14" x2="280" y2="14" stroke="#16a34a" stroke-width="1.6"/>
+        <polyline fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" points="10,70 60,48 100,58 130,72 170,50 210,30 260,12"/>
+        <circle cx="130" cy="72" r="6" fill="#dc2626"/><text x="114" y="94" font-size="10" fill="#991b1b" font-weight="700">out at 0</text>
+        <text x="276" y="30" font-size="9.5" fill="#166534" font-weight="700" text-anchor="end">target hit, without you</text></svg>
+      <p>A normal dip touched your entry and took you out. Then price went to your target. You got <b>zero instead of +2R</b>.</p></div>
+  </div>
+
+  <h2>When to move it: three common rules</h2>
+  <table class="t">
+    <tr><th>Rule</th><th>How</th><th>Good for</th></tr>
+    <tr><td>After TP1</td><td>first partial closed (page 20), stop to entry for the rest</td><td>multi-target plans: the trade can't lose any more</td></tr>
+    <tr><td>After +1R</td><td>price has moved as far as your risk in your favour</td><td>single-target trades</td></tr>
+    <tr><td>After new structure</td><td>a new higher low has formed above your entry</td><td>trend trades: the chart itself says the risk is gone</td></tr>
+  </table>
+
+  <h2>Two details that matter</h2>
+  <div class="two">
+    <div class="tip"><b>Entry plus a little.</b> Put the stop a few points <b>past</b> your entry (gold: $0.30–1.00) so the spread
+    and commission are paid. Exactly at entry still loses a few dollars.</div>
+    <div class="warn"><b>Not too early.</b> Moving to break-even after a $2 move on gold turns most winners into zeros. Give the
+    trade room to breathe first: use one of the three rules above.</div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Take your last 10 demo trades, or 10 setups on the chart. Mark where a break-even stop at <b>+1R</b> would have closed each one. Count: how many losses did it save, and how many winners did it cut to zero?</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Break-even (BE)</b> stop at your entry</span>
+    <span class="chip"><b>Free trade</b> can't lose any more</span>
+    <span class="chip"><b>Scratch</b> a trade closed at about zero</span>
+  </div>
+  <div class="remember"><b>Remember:</b> break-even protects you from a <b>loss</b>, not from being <b>wrong about the timing</b>.
+  Use a fixed rule for when to move it, and test it: too early costs more than it saves.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Trailing stop →</span></div>
+</div>
+
+<div class="page" id="p22">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">22</span></div>
+  <h1>The trailing stop</h1>
+  <p class="lead">A <b>trailing stop</b> follows price in your favour and never moves back. It lets a winner run as far as the
+  market wants, and closes it when the move is <b>over</b>, not when you get nervous.</p>
+
+  <svg viewBox="0 0 640 190" style="width:100%;height:52mm">
+    <polyline fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round" points="10,170 60,140 90,152 140,110 170,124 220,80 250,94 300,56 330,70 390,30 430,48 470,40 500,88 520,96"/>
+    <polyline fill="none" stroke="#16a34a" stroke-width="2.4" points="10,180 90,180 90,160 170,160 170,132 250,132 250,102 330,102 330,78 430,78 430,56 520,56"/>
+    <g fill="#16a34a"><circle cx="90" cy="152" r="4"/><circle cx="170" cy="124" r="4"/><circle cx="250" cy="94" r="4"/><circle cx="330" cy="70" r="4"/><circle cx="430" cy="48" r="4"/></g>
+    <circle cx="480" cy="56" r="7" fill="#dc2626"/><text x="492" y="52" font-size="10.5" font-weight="700" fill="#991b1b">stopped out here, in profit</text>
+    <text x="120" y="186" font-size="10.5" fill="#166534" font-weight="700">stop moves up under each new higher low, never down</text>
+  </svg>
+
+  <h2>Four ways to trail</h2>
+  <table class="t">
+    <tr><th>Method</th><th>How</th><th>Plus</th><th>Minus</th></tr>
+    <tr><td>Structure</td><td>under each new higher low (the picture above)</td><td>follows the trend's own logic</td><td>big gaps between moves</td></tr>
+    <tr><td>Candle</td><td>under the low of the previous candle</td><td>very tight, locks a lot</td><td>a normal dip stops you</td></tr>
+    <tr><td>ATR</td><td>2 × ATR under the highest price so far</td><td>adapts to how wild the market is</td><td>needs an indicator or an EA</td></tr>
+    <tr><td>Fixed</td><td>a fixed distance, e.g. $8 behind price</td><td>simple, built into MT5</td><td>ignores the chart</td></tr>
+  </table>
+
+  <h2>In MT5</h2>
+  <div class="warn">Right-click an open position → <b>Trailing Stop</b> → choose a distance. Important: MT5's trailing stop runs
+  <b>inside your app</b>. If you close MT5 or your PC sleeps, it <b>stops trailing</b> (your last stop stays at the broker). For
+  trades you hold while away, trail by hand, or use an EA on a computer that stays on.</div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Open a gold <b>M15</b> chart and find yesterday's best move. Trail it with the <b>structure</b> method and with
+  the <b>candle</b> method on paper. Where would each one have closed? Which one kept more?</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Trailing stop</b> a stop that follows price</span>
+    <span class="chip"><b>Lock in</b> secure part of a profit</span>
+    <span class="chip"><b>Give back</b> profit lost before the exit</span>
+  </div>
+  <div class="remember"><b>Remember:</b> a trailing stop always gives back <b>some</b> profit: that's the price of catching big
+  moves. Trail the <b>runner</b>, not the whole position.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Scaling in, averaging down, grids →</span></div>
+</div>
+
+<div class="page" id="p23">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">23</span></div>
+  <h1>Adding to a trade, and the grid</h1>
+  <p class="lead">You can add to a position after you're in. Adding to a <b>winner</b> can be smart. Adding to a <b>loser</b> is how
+  most blown accounts die. A <b>grid</b> is adding to a loser, automated.</p>
+
+  <div class="three">
+    <div class="card long"><span class="tag">SCALING IN</span><h3>Add to a winner</h3><p>Price moved your way and your first stop is
+      already at break-even. The add brings <b>no extra risk</b> beyond your original plan.</p></div>
+    <div class="card short"><span class="tag">AVERAGING DOWN</span><h3>Add to a loser</h3><p>Price went against you, you buy more
+      "cheaper". Your average gets better, your <b>risk gets bigger</b>.</p></div>
+    <div class="card short"><span class="tag">GRID / MARTINGALE</span><h3>Adds at fixed steps</h3><p>Orders every $10 against you,
+      often <b>doubling</b> the size each time. Wins small and often, loses rarely but huge.</p></div>
+  </div>
+
+  <h2>The grid in numbers: buy gold, add every $10 lower, double the size</h2>
+  <table class="t">
+    <tr><th>Gold falls to</th><th>Grid holds</th><th>Grid is down</th><th>One trade with a stop at 3,640</th></tr>
+    <tr><td>3,650 (start)</td><td>0.10 lot</td><td>$0</td><td>$0</td></tr>
+    <tr><td>3,640</td><td>0.30 lot</td><td class="r">−$100</td><td class="r">−$100, closed</td></tr>
+    <tr><td>3,630</td><td>0.70 lot</td><td class="r">−$400</td><td>—</td></tr>
+    <tr><td>3,620</td><td>1.50 lot</td><td class="r">−$1,100</td><td>—</td></tr>
+    <tr><td>3,610</td><td>1.50 lot (full)</td><td class="r">−$2,600</td><td>—</td></tr>
+    <tr><td>3,600</td><td>1.50 lot</td><td class="r"><b>−$4,100</b></td><td>—</td></tr>
+  </table>
+  <p class="s" style="margin-top:2mm">A $50 drop is a <b>normal day</b> for gold (page 2). The grid still looks attractive: at 3,630 its
+  average price is 3,635.71, so a small $6 bounce gets it back to zero. That's why it wins so often, until the day it doesn't bounce.</p>
+
+  <div class="two" style="margin-top:3mm">
+    <div class="money" style="grid-template-columns:1fr 1fr">
+      <div>19 good days<span class="big g">+$50</span>each: +$950</div>
+      <div>1 bad day<span class="big r">−$4,100</span>gone, and more</div>
+    </div>
+    <div class="warn">If you use adds at all: decide the <b>total</b> size and the <b>one stop for everything</b> before the first
+    trade, so the worst case is a number you know. A grid without a final stop has no worst case.</div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Take today's gold chart. Start a pretend grid at the day's high: 0.10 lot, then add every $10 lower, doubling. Use the table above and write down the <b>worst moment of the day in dollars</b>.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Scaling in</b> adding to a winner</span>
+    <span class="chip"><b>Averaging down</b> adding to a loser</span>
+    <span class="chip"><b>Grid</b> orders at fixed steps</span>
+    <span class="chip"><b>Martingale</b> doubling after a loss</span>
+  </div>
+  <div class="remember"><b>Remember:</b> add to winners, <b>never</b> to losers. A strategy that wins 95% of the time can still
+  empty your account. Look at the size of the losses, not how often you win.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Hedging →</span></div>
+</div>
+
+<div class="page" id="p24">
+  <div class="top"><span><b>Chapter 3</b> &nbsp;·&nbsp; The trade</span><span class="num">24</span></div>
+  <h1>Hedging</h1>
+  <p class="lead"><b>Hedging</b> means holding a position that moves the opposite way to another one, so a loss on one is offset
+  by a gain on the other. Done right, it reduces risk. Done the beginner way, it <b>hides a loss</b>.</p>
+
+  <h2>The beginner's hedge: buy and sell the same market</h2>
+  <div class="two" style="align-items:center">
+    <svg viewBox="0 0 300 170" style="width:100%;height:46mm">
+      <polyline fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" points="10,40 60,50 100,80 140,110 180,104 220,120 260,96 290,116"/>
+      <circle cx="10" cy="40" r="6" fill="#16a34a"/><text x="20" y="30" font-size="10.5" font-weight="700" fill="#166534">buy 0.10 at 3,650</text>
+      <circle cx="140" cy="110" r="6" fill="#dc2626"/><text x="140" y="134" font-size="10.5" font-weight="700" fill="#991b1b" text-anchor="middle">sell 0.10 at 3,630</text>
+      <rect x="150" y="146" width="145" height="20" rx="4" fill="#0f172a"/><text x="222" y="160" font-size="10.5" font-weight="700" fill="#fbbf24" text-anchor="middle">P/L frozen at −$200</text>
+    </svg>
+    <div class="tip">You're down $200 and don't want to take the loss, so you sell 0.10 lot as well. Now the loss can't grow:
+    every dollar one side loses, the other makes.<br><br>But you now pay <b>two spreads</b> and <b>two swaps</b>, and you still have
+    to decide which side to close first. It's the same decision as before, <b>just later and more expensive</b>.</div>
+  </div>
+
+  <h2>Hedging that makes sense</h2>
+  <div class="three">
+    <div class="card"><h3>Protect a long-term holding</h3><p>You own stocks for years. Before a big event you short the index
+      for a few days, instead of selling everything.</p></div>
+    <div class="card"><h3>Two related markets</h3><p>Long one market, short a related one, to trade the <b>difference</b> between them.
+      Advanced: later, not now.</p></div>
+    <div class="card"><h3>Copy or bot setups</h3><p>Two strategies on one account may hold opposite trades. That's fine if
+      each has its own stop and plan.</p></div>
+  </div>
+
+  <h2>Your account decides if you can</h2>
+  <table class="t">
+    <tr><th>Account mode</th><th>What happens when you sell while long</th></tr>
+    <tr><td>Hedging (most MT5 brokers)</td><td>a second position opens: you hold a buy and a sell at the same time</td></tr>
+    <tr><td>Netting (futures, some brokers)</td><td>the sell reduces or closes your buy: there is only ever <b>one net position</b></td></tr>
+    <tr><td>US-regulated brokers</td><td>holding both sides of the same market is not allowed (FIFO rule)</td></tr>
+  </table>
+
+  <h2>Try it now</h2>
+  <div class="tip">In MT5, open the <b>Journal</b> tab at the bottom and look for the line that says <b>"trading has been enabled - hedging mode"</b> (or netting mode). Now you know which kind of account you have.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Hedge</b> a position that offsets another</span>
+    <span class="chip"><b>Locked position</b> buy and sell together</span>
+    <span class="chip"><b>Netting</b> one position per market</span>
+    <span class="chip"><b>Hedging account</b> many positions per market</span>
+  </div>
+  <div class="remember"><b>Remember:</b> a hedge on the same market is a <b>stop loss you haven't taken yet</b>. If the trade is
+  wrong, close it. That's what the stop was for.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Chapter 4: Risk management →</span></div>
+</div>
+<div class="nav"><a href="index.html">Contents</a> &nbsp;·&nbsp; <a href="chapter-2.html">← Reading the chart</a> &nbsp;·&nbsp; <span class="here">Chapter 3: The trade</span> &nbsp;·&nbsp; <a href="chapter-4.html">Risk management →</a> &nbsp;·&nbsp; <a href="TradingFromZero.pdf">Download PDF</a></div>
+<script>
+  function fit() { var z = Math.min(1, (document.documentElement.clientWidth - 12) / 794);
+    document.querySelectorAll('.page').forEach(function (p) { p.style.zoom = z; }); }
+  window.addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>

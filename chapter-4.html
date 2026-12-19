@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading from Zero · Chapter 4: Risk management</title>
+<link rel="stylesheet" href="book.css">
+</head>
+<body>
+<div class="nav"><a href="index.html">Contents</a> &nbsp;·&nbsp; <a href="chapter-3.html">← The trade</a> &nbsp;·&nbsp; <span class="here">Chapter 4: Risk management</span> &nbsp;·&nbsp; <a href="chapter-5.html">Fundamentals and news →</a> &nbsp;·&nbsp; <a href="TradingFromZero.pdf">Download PDF</a></div>
+<div class="page" id="p25">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">25</span></div>
+  <h1>Risk per trade: the 1% rule</h1>
+  <p class="lead">Before any trade, decide how much of your account you are willing to lose if the stop is hit. Professionals keep it
+  small: <b>1% or less</b>. On a $10,000 account that's <b>$100</b> per trade, whatever the market and whatever the stop.</p>
+
+  <h2>Why so small? Because losing streaks are normal</h2>
+  <p class="s">With a 40% win rate (a good strategy can win less than half the time), <b>10 losses in a row are more likely than not</b>
+  somewhere in 500 trades. Here's what that streak does to a $10,000 account:</p>
+  <div class="bars" style="grid-template-columns: 34mm 1fr 34mm">
+    <span>1% per trade</span><div class="bar" style="width:9.6%;background:#16a34a"></div><b class="g">−$960 (−9.6%)</b>
+    <span>2% per trade</span><div class="bar" style="width:18.3%;background:#84cc16"></div><b>−$1,830 (−18%)</b>
+    <span>5% per trade</span><div class="bar" style="width:40.1%;background:#f59e0b"></div><b class="r">−$4,010 (−40%)</b>
+    <span>10% per trade</span><div class="bar" style="width:65.1%;background:#dc2626"></div><b class="r">−$6,510 (−65%)</b>
+  </div>
+  <p class="s" style="margin-top:2mm">At 1% you are a bit annoyed and keep trading. At 10% you need to <b>triple</b> what's left to get back (page 29).</p>
+
+  <h2>What the 1% is, and isn't</h2>
+  <div class="two">
+    <div class="tip"><b class="g">✔ It is</b> the money you lose <b>if the stop is hit</b>: the distance to your stop × your size.
+    A wide stop means a small size, a tight stop a bigger size: the dollar risk stays the same (page 26).</div>
+    <div class="warn"><b class="r">✘ It is not</b> "1% of my account as margin", or "a position worth 1% of my account".
+    Without a stop loss there is no way to know your risk at all: it could be 100%.</div>
+  </div>
+
+  <h2>How much should you risk?</h2>
+  <table class="t">
+    <tr><th>You are</th><th>Risk per trade</th><th>On $10,000</th></tr>
+    <tr><td>Learning (first live months)</td><td>0.25% – 0.5%</td><td>$25 – $50</td></tr>
+    <tr><td>Proven on 100+ trades</td><td>0.5% – 1%</td><td>$50 – $100</td></tr>
+    <tr><td>Professional, very sure of the edge</td><td>1% – 2%, rarely more</td><td>$100 – $200</td></tr>
+  </table>
+
+  <h2>Try it now</h2>
+  <div class="tip">Write your number on a sticky note on your screen: <b>"Max risk per trade: $___"</b>. 1% of your account, or less.
+  Every trade from now on is sized to that number, never "it feels like a good one".</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Risk per trade</b> what a hit stop costs</span>
+    <span class="chip"><b>Losing streak</b> losses in a row</span>
+    <span class="chip"><b>1R</b> one unit of your risk</span>
+  </div>
+  <div class="remember"><b>Remember:</b> you can't control whether a trade wins. You <b>can</b> control how much it costs when it
+  doesn't. Small risk keeps you in the game long enough to get good.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Position size calculator →</span></div>
+</div>
+
+<div class="page" id="p26">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">26</span></div>
+  <h1>The position size calculator</h1>
+  <p class="lead">You know your risk in dollars (page 25) and your stop from the chart (page 19). The size is <b>calculated</b>
+  from those two. Never guessed, never "my usual lot".</p>
+
+  <div class="formula" style="font-size:13.5pt">lots = <span>risk in $</span> ÷ ( <span>stop distance</span> × <span>$ per 1 lot per $1 move</span> )</div>
+
+  <h2>Gold, $10,000 account, 1% risk = $100</h2>
+  <table class="t">
+    <tr><th>Stop distance</th><th>Calculation</th><th>Size</th><th>Loss if hit</th></tr>
+    <tr><td>$5</td><td>100 ÷ (5 × 100)</td><td><b>0.20 lot</b></td><td>$100</td></tr>
+    <tr><td>$10</td><td>100 ÷ (10 × 100)</td><td><b>0.10 lot</b></td><td>$100</td></tr>
+    <tr><td>$25</td><td>100 ÷ (25 × 100)</td><td><b>0.04 lot</b></td><td>$100</td></tr>
+  </table>
+  <p class="s" style="margin-top:2mm">The stop changes, the size changes, <b>the risk doesn't</b>. That's the whole trick.</p>
+
+  <h2>Other markets, same $100</h2>
+  <div class="three">
+    <div class="card"><span class="tag">EURUSD</span><h3>Stop 25 pips</h3><p>100 ÷ (25 × $10)</p><div class="ex">= <b>0.40 lot</b></div></div>
+    <div class="card"><span class="tag">US500 ($1 / point)</span><h3>Stop 20 points</h3><p>100 ÷ (20 × $1)</p><div class="ex">= <b>5 lots</b></div></div>
+    <div class="card"><span class="tag">MES FUTURES</span><h3>Stop 10 points</h3><p>100 ÷ (10 × $5)</p><div class="ex">= <b>2 contracts</b></div></div>
+  </div>
+
+  <h2>Fill-in worksheet</h2>
+  <div class="worksheet">
+    <div>1. Account balance</div><div class="line">$</div>
+    <div>2. Risk % (1% or less)</div><div class="line">%</div>
+    <div>3. Money at risk = 1 × 2</div><div class="line">$</div>
+    <div>4. Stop distance (entry − stop)</div><div class="line"></div>
+    <div>5. Value of a $1 / 1 point / 1 pip move for 1 lot</div><div class="line">$</div>
+    <div>6. Lots = 3 ÷ (4 × 5), <b>rounded down</b></div><div class="line">lots</div>
+  </div>
+
+  <h2>Two rules</h2>
+  <div class="two">
+    <div class="tip"><b>Always round down</b> to the broker's step (0.01). 0.047 lot becomes 0.04, never 0.05.</div>
+    <div class="warn"><b>Smaller than 0.01?</b> Then the stop is too wide for your account. Skip the trade, or find one with a closer stop.</div>
+  </div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Position size</b> how many lots</span>
+    <span class="chip"><b>Stop distance</b> entry to stop</span>
+    <span class="chip"><b>Round down</b> never risk more than planned</span>
+  </div>
+  <div class="remember"><b>Remember:</b> <b>stop first, size second</b>. The chart picks the stop, the calculator picks the size,
+  and your risk is the same $100 on every trade.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Risk:reward and win rate →</span></div>
+</div>
+
+<div class="page" id="p27">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">27</span></div>
+  <h1>Risk:reward and win rate</h1>
+  <p class="lead">Beginners chase a high <b>win rate</b>. But how often you win means nothing without <b>how much</b> you win
+  compared to how much you lose. The two numbers only work <b>together</b>.</p>
+
+  <h2>How often must you win just to break even?</h2>
+  <div class="bars" style="grid-template-columns: 30mm 1fr 18mm">
+    <span>R:R 1 : 0.5</span><div class="bar" style="width:66.7%;background:#dc2626"></div><b>67%</b>
+    <span>R:R 1 : 1</span><div class="bar" style="width:50%;background:#f59e0b"></div><b>50%</b>
+    <span>R:R 1 : 2</span><div class="bar" style="width:33.3%;background:#84cc16"></div><b>33%</b>
+    <span>R:R 1 : 3</span><div class="bar" style="width:25%;background:#16a34a"></div><b>25%</b>
+  </div>
+  <p class="s" style="margin-top:2mm">The formula: break-even win rate = 1 ÷ (1 + reward). At 1 : 2 you can lose two trades in three and
+  still not lose money.</p>
+
+  <h2>Two traders, 10 trades each, $100 risk</h2>
+  <div class="two">
+    <div class="card short"><span class="tag">TRADER A</span><h3>Wins 7 of 10, at 1 : 0.5</h3>
+      <p>7 wins × $50 = +$350<br>3 losses × $100 = −$300</p><div class="ex">Result: <b>+$50</b>. Feels great, makes little.</div></div>
+    <div class="card long"><span class="tag">TRADER B</span><h3>Wins 4 of 10, at 1 : 2</h3>
+      <p>4 wins × $200 = +$800<br>6 losses × $100 = −$600</p><div class="ex">Result: <b>+$200</b>. Feels bad, makes four times more.</div></div>
+  </div>
+
+  <h2>The catch: you can't just pick 1 : 5</h2>
+  <div class="warn">The further away your target, the <b>less often</b> price reaches it. Win rate and R:R pull against each other.
+  The answer isn't the biggest R:R: it's targets at <b>real levels</b> (page 11), and then testing what win rate you actually get
+  (Chapter 6). For most beginners, aim for <b>1 : 1.5 to 1 : 3</b>.</div>
+
+  <table class="t" style="margin-top:3mm">
+    <tr><th>Style</th><th>Typical R:R</th><th>Typical win rate</th><th>Feels like</th></tr>
+    <tr><td>Scalping, tight targets</td><td>1 : 0.5 – 1 : 1</td><td>55 – 70%</td><td>winning a lot, then one loss eats a week</td></tr>
+    <tr><td>Day / swing at levels</td><td>1 : 1.5 – 1 : 3</td><td>35 – 50%</td><td>more losses than wins, account still grows</td></tr>
+    <tr><td>Trend following, runners</td><td>1 : 3 – 1 : 10</td><td>20 – 35%</td><td>long losing streaks, a few huge wins</td></tr>
+  </table>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Win rate</b> % of trades that win</span>
+    <span class="chip"><b>R:R</b> reward for each $1 risked</span>
+    <span class="chip"><b>Break-even win rate</b> the minimum to not lose</span>
+  </div>
+  <div class="remember"><b>Remember:</b> it doesn't matter how often you're right. It matters how much you make when you're right,
+  and how little you lose when you're wrong.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Expectancy →</span></div>
+</div>
+
+<div class="page" id="p28">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">28</span></div>
+  <h1>Expectancy: the one number</h1>
+  <p class="lead"><b>Expectancy</b> puts win rate and R:R into one number: what you make <b>on average per trade</b>, in R
+  (units of your risk). Positive = the method makes money over time. Negative = it loses, no matter how good it feels.</p>
+
+  <div class="formula">expectancy = <span>win% × average win</span> − <span>loss% × average loss</span></div>
+
+  <h2>Worked example</h2>
+  <div class="money">
+    <div>Win 45% of trades<br>average win <b>2R</b><span class="big g">0.45 × 2 = 0.90R</span></div>
+    <div>Lose 55% of trades<br>average loss <b>1R</b><span class="big r">0.55 × 1 = 0.55R</span></div>
+    <div>Expectancy<br>per trade<span class="big">+0.35R</span>with $100 risk: +$35 per trade</div>
+  </div>
+  <p class="s" style="margin-top:2mm">Over 100 trades: 100 × $35 = <b>+$3,500</b>. Not on every trade, not in every week, but on average.</p>
+
+  <h2>Same idea, three methods</h2>
+  <table class="t">
+    <tr><th>Method</th><th>Win rate</th><th>Avg win / avg loss</th><th>Expectancy</th><th>100 trades at $100</th></tr>
+    <tr><td>A</td><td>70%</td><td>0.4R / 1R</td><td class="r">−0.02R</td><td class="r">−$200</td></tr>
+    <tr><td>B</td><td>50%</td><td>1.2R / 1R</td><td class="g">+0.10R</td><td class="g">+$1,000</td></tr>
+    <tr><td>C</td><td>35%</td><td>2.5R / 1R</td><td class="g">+0.225R</td><td class="g">+$2,250</td></tr>
+  </table>
+  <p class="s" style="margin-top:2mm">Method A wins most often and is the only one that <b>loses money</b>.</p>
+
+  <h2>Why one week tells you nothing</h2>
+  <div class="two" style="align-items:center">
+    <svg viewBox="0 0 300 140" style="width:100%;height:38mm">
+      <line x1="0" y1="110" x2="300" y2="110" stroke="#cbd5e1"/>
+      <polyline fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linejoin="round" points="0,110 15,118 30,126 45,112 60,120 75,128 90,104 105,112 120,96 135,104 150,112 165,88 180,96 195,72 210,80 225,88 240,64 255,72 270,48 285,56 300,30"/>
+      <rect x="0" y="80" width="78" height="56" fill="#fee2e2" opacity=".5"/><text x="39" y="94" font-size="10" text-anchor="middle" fill="#991b1b" font-weight="700">first 5 trades</text>
+      <text x="300" y="22" font-size="10" text-anchor="end" fill="#166534" font-weight="700">same method, 20 trades later</text>
+    </svg>
+    <div class="tip">A positive method still has bad stretches. Judge it on <b>at least 30 trades</b>, better 100. Change the method
+    because the numbers say so, never because of the last three trades.</div>
+  </div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Expectancy</b> average result per trade</span>
+    <span class="chip"><b>Edge</b> a positive expectancy</span>
+    <span class="chip"><b>Sample size</b> how many trades you judge on</span>
+    <span class="chip"><b>Profit factor</b> total wins ÷ total losses</span>
+  </div>
+  <div class="remember"><b>Remember:</b> a positive expectancy plus <b>small risk</b> plus <b>many trades</b> is the whole business.
+  Trading is not about the next trade, it's about the next hundred.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Drawdown and the recovery maths →</span></div>
+</div>
+
+<div class="page" id="p29">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">29</span></div>
+  <h1>Drawdown and the recovery maths</h1>
+  <p class="lead">A <b>drawdown</b> is how far your account falls from its highest point before it makes a new high. Every trader
+  has them. The danger is in the maths: <b>losses and gains are not symmetric</b>.</p>
+
+  <h2>Lose this much, and you need this much to get back</h2>
+  <svg viewBox="0 0 640 175" style="width:100%;height:48mm">
+    <g font-size="11" font-weight="700" text-anchor="middle">
+      
+      <text x="55" y="168" fill="#0f172a">−10%</text><rect x="25" y="138" width="60" height="13" fill="#16a34a"/><text x="55" y="132" fill="#166534">+11%</text>
+      <text x="155" y="168" fill="#0f172a">−20%</text><rect x="125" y="125" width="60" height="26" fill="#16a34a"/><text x="155" y="119" fill="#166534">+25%</text>
+      <text x="255" y="168" fill="#0f172a">−30%</text><rect x="225" y="108" width="60" height="43" fill="#84cc16"/><text x="255" y="102" fill="#3f6212">+43%</text>
+      <text x="355" y="168" fill="#0f172a">−50%</text><rect x="325" y="51" width="60" height="100" fill="#f59e0b"/><text x="355" y="45" fill="#b45309">+100%</text>
+      <text x="455" y="168" fill="#0f172a">−60%</text><rect x="425" y="1" width="60" height="150" fill="#dc2626"/><text x="455" y="20" fill="#fff">+150%</text>
+      <text x="575" y="168" fill="#0f172a">−90%</text><rect x="525" y="1" width="100" height="150" fill="#7f1d1d"/><text x="575" y="60" fill="#fff">+900%</text><text x="575" y="76" fill="#fecaca" font-size="9.5">off the chart</text>
+    </g>
+    <line x1="0" y1="151" x2="640" y2="151" stroke="#0f172a"/>
+  </svg>
+  <p class="s">Lose 50% of $10,000 and you have $5,000. To get back to $10,000, that $5,000 must <b>double</b>: +100%.</p>
+
+  <h2>Your drawdown plan: decide it now, not in the middle of one</h2>
+  <table class="t">
+    <tr><th>Account is down from its high</th><th>Do this</th></tr>
+    <tr><td>−5%</td><td>normal. Check that you followed your rules on every losing trade</td></tr>
+    <tr><td>−10%</td><td><b>halve your risk</b> per trade (1% → 0.5%) until you make a new high</td></tr>
+    <tr><td>−15%</td><td><b>stop trading live</b>. Back to demo, review the last 30 trades: market changed, or you changed?</td></tr>
+  </table>
+
+  <div class="two" style="margin-top:3mm">
+    <div class="tip"><b>Why halve the risk?</b> Smaller losses while you're cold, and the losing streak can't dig the hole much deeper.
+    Full risk again only after a new account high.</div>
+    <div class="warn"><b>Never</b> double your size to "win it back quickly". That's how a −10% becomes −40%: the most common way
+    accounts die.</div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">In MT5 open <b>View → Reports</b> for your demo account and find its <b>maximum drawdown</b>. Then fill in your own plan: at −___% I halve my risk, at −___% I stop and go back to demo.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Drawdown</b> fall from the highest point</span>
+    <span class="chip"><b>Max drawdown</b> the worst fall so far</span>
+    <span class="chip"><b>Equity high</b> the account's best level</span>
+    <span class="chip"><b>Revenge trading</b> trying to win it back fast</span>
+  </div>
+  <div class="remember"><b>Remember:</b> it's easy to fall and slow to climb. Protect the account first; the profits come from what
+  you <b>didn't</b> lose.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Leverage, margin and the margin call →</span></div>
+</div>
+
+<div class="page" id="p30">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">30</span></div>
+  <h1>Margin, margin call and stop out</h1>
+  <p class="lead">Leverage (page 5) lets you open big positions with little money. The broker keeps part of your account aside as
+  <b>margin</b>. If your losses eat into it, the broker warns you, and then <b>closes your trades for you</b>.</p>
+
+  <h2>The five numbers at the bottom of MT5</h2>
+  <table class="t">
+    <tr><th>Number</th><th>Means</th><th>Example</th></tr>
+    <tr><td>Balance</td><td>money in the account, from closed trades</td><td>$10,000</td></tr>
+    <tr><td>Equity</td><td>balance + the profit or loss of open trades</td><td>$10,000 at the start</td></tr>
+    <tr><td>Margin</td><td>money locked up to hold your open positions</td><td>1 lot gold at 1:100 = $3,650</td></tr>
+    <tr><td>Free margin</td><td>equity − margin: what's left for new trades</td><td>$6,350</td></tr>
+    <tr><td>Margin level</td><td>equity ÷ margin × 100%</td><td>274%</td></tr>
+  </table>
+
+  <h2>What happens when 1 lot of gold goes against you</h2>
+  <svg viewBox="0 0 640 120" style="width:100%;height:33mm">
+    <defs><linearGradient id="mg" x1="0" x2="1"><stop offset="0" stop-color="#16a34a"/><stop offset=".55" stop-color="#f59e0b"/><stop offset="1" stop-color="#dc2626"/></linearGradient></defs>
+    <rect x="10" y="40" width="620" height="22" rx="11" fill="url(#mg)"/>
+    <g font-size="11" font-weight="700" text-anchor="middle">
+      <circle cx="20" cy="51" r="7" fill="#fff" stroke="#0f172a" stroke-width="2"/><text x="10" y="30" fill="#166534" text-anchor="start">start: equity $10,000</text><text x="10" y="82" fill="#334155" text-anchor="start">margin level 274%</text>
+      <circle cx="400" cy="51" r="7" fill="#fff" stroke="#0f172a" stroke-width="2"/><text x="400" y="30" fill="#b45309">MARGIN CALL at 100%</text><text x="400" y="82" fill="#334155">gold −$63.50 · loss $6,350</text>
+      <circle cx="620" cy="51" r="7" fill="#fff" stroke="#0f172a" stroke-width="2"/><text x="580" y="30" fill="#991b1b">STOP OUT at 50%</text><text x="560" y="82" fill="#334155">gold −$81.75 · loss $8,175</text>
+    </g>
+    <text x="10" y="110" font-size="10" fill="#64748b">Margin call and stop-out levels differ per broker; 100% and 50% are common. A $82 gold move happens in two bad days.</text>
+  </svg>
+
+  <div class="two">
+    <div class="tip"><b>Margin call:</b> a warning. Your equity has fallen to the margin. You can't open new trades. Many brokers
+    don't even send a message any more.</div>
+    <div class="warn"><b>Stop out:</b> the broker closes your biggest losing trade at market, then the next, until the margin level is
+    back above the line. You don't choose the price.</div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">On demo, open 1 lot of gold and look at the <b>Margin</b> and <b>Margin level</b> at the bottom of the Trade tab.
+  Then close it and open 0.10 lot. How much margin does each one take? (Close both before anything moves.)</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Equity</b> balance + open P/L</span>
+    <span class="chip"><b>Free margin</b> room for new trades</span>
+    <span class="chip"><b>Margin level</b> equity ÷ margin</span>
+    <span class="chip"><b>Stop out</b> forced closing by the broker</span>
+  </div>
+  <div class="remember"><b>Remember:</b> if you ever see a margin call, the problem isn't the market, it's your <b>size</b>. With
+  1% risk and a stop loss, your stop closes the trade long before the broker has to.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Daily and weekly limits →</span></div>
+</div>
+
+<div class="page" id="p31">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">31</span></div>
+  <h1>Daily and weekly limits</h1>
+  <p class="lead">Risk per trade protects you from one bad trade. <b>Limits</b> protect you from one bad <b>day</b>: the day you
+  lose three in a row, get angry, and start clicking. Set them when you're calm, so they work when you're not.</p>
+
+  <h2>Five limits every trader should have</h2>
+  <table class="t">
+    <tr><th>Limit</th><th>A good start</th><th>Why</th></tr>
+    <tr><td>Max loss per day</td><td>2% (2 or 3 full losses), then <b>stop</b></td><td>after 3 losses, your decisions get worse, not better</td></tr>
+    <tr><td>Max loss per week</td><td>5%, then stop until Monday</td><td>a bad week stays a bad week, not a bad month</td></tr>
+    <tr><td>Max trades per day</td><td>3 to 5</td><td>more trades usually means worse setups</td></tr>
+    <tr><td>Max open risk at once</td><td>2% to 3% across all trades</td><td>five open trades at 1% = 5% gone if the market turns</td></tr>
+    <tr><td>Stop after a big win too</td><td>e.g. +3% in a day</td><td>euphoria makes the same mistakes as anger</td></tr>
+  </table>
+
+  <h2>Hidden doubling: correlated trades</h2>
+  <div class="two" style="align-items:center">
+    <div class="card short"><h3>Looks like two trades</h3><p><b>Long gold</b> 1% + <b>long silver</b> 1%. Or long <b>S&amp;P</b> +
+      long <b>Nasdaq</b>. Or <b>short USD</b> against euro and pound.</p>
+      <div class="ex">These move together. When one stops out, the other usually does too: that's <b>2% on one idea</b>.</div></div>
+    <div class="tip"><b>Rule:</b> trades on markets that move together count as <b>one trade</b>. Either split the 1% between
+    them (0.5% each) or pick the best one.</div>
+  </div>
+
+  <h2>Make the limits automatic</h2>
+  <div class="tip">Willpower runs out exactly when you need it. Let a tool enforce it: many trading robots (EAs) and prop
+  platforms have a <b>daily loss limit</b> that closes everything and blocks new trades. Or keep it simple: when the day's limit is
+  hit, <b>close the trading app</b>. Write the limit in your trading plan (Chapter 6).</div>
+
+  <h2>Try it now: your limits card</h2>
+  <div class="check">
+    <div>Max loss per day: <b>$____</b></div><div>Max loss per week: <b>$____</b></div>
+    <div>Max trades per day: <b>____</b></div><div>Max open risk at once: <b>$____</b></div>
+  </div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Daily loss limit</b> stop for the day</span>
+    <span class="chip"><b>Open risk</b> total risk of all open trades</span>
+    <span class="chip"><b>Correlation</b> markets that move together</span>
+    <span class="chip"><b>Tilt</b> trading on emotion after losses</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the market will be there tomorrow. Your job on a bad day is not to win it back, it's to
+  <b>stop the bleeding</b> and come back fresh.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Prop firms: how they really work →</span></div>
+</div>
+
+<div class="page" id="p32">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">32</span></div>
+  <h1>Prop firms: how they really work</h1>
+  <p class="lead">A <b>prop firm</b> promises to let you trade <b>its</b> money: pay a fee, pass a test, keep up to 80–90% of the
+  profit. It sounds like the shortcut every beginner wants. Look at <b>where their money comes from</b> before you pay.</p>
+
+  <h2>The typical deal</h2>
+  <table class="t">
+    <tr><th>You pay</th><th>To pass you must</th><th>And never</th></tr>
+    <tr><td>$100 – $600 per "challenge", again after every fail or reset</td><td>make +8–10%, then often +5% in a second phase, within the rules</td>
+      <td>lose 4–5% in one day, or 8–10% in total (often counted from your <b>highest</b> point)</td></tr>
+  </table>
+
+  <h2>Follow the money: 100 traders pay a fee</h2>
+  <svg viewBox="0 0 640 112" style="width:100%;height:30mm">
+    <g font-size="11" font-weight="700">
+      <rect x="0" y="6" width="620" height="22" rx="4" fill="#94a3b8"/><text x="8" y="21" fill="#fff">100 pay the fee · the firm collects e.g. 100 × $300 = $30,000 up front</text>
+      <rect x="0" y="40" width="62" height="22" rx="4" fill="#f59e0b"/><text x="70" y="55" fill="#b45309">under 10 pass (industry estimates vary)</text>
+      <rect x="0" y="74" width="16" height="22" rx="4" fill="#16a34a"/><text x="24" y="89" fill="#166534">only a few are ever paid out, from the fees the other 90+ paid</text>
+    </g>
+  </svg>
+  <p class="s">Most "funded" accounts are <b>simulated</b>: no real money is ever traded. The firm earns when you <b>fail</b> and buy
+  another challenge, not when you win. That's the business model.</p>
+
+  <h2>Why it's a bad deal for most traders</h2>
+  <div class="two">
+    <ul class="l">
+      <li><b>You trade the rules, not the market.</b> A daily loss limit and a deadline push you to force trades and oversize.</li>
+      <li><b>Fees repeat.</b> Six failed $500 challenges = $3,000 gone: enough to open your own account.</li>
+      <li><b>Small print</b>: no news trading, consistency rules, lot limits, weekend rules. One slip and the account is closed,
+      profit and all.</li>
+    </ul>
+    <ul class="l">
+      <li><b>Payouts can be refused</b> for a "rule breach", delayed, or capped.</li>
+      <li><b>Firms disappear.</b> In 2023–24 several well-known prop firms closed or froze payouts, some after regulator action.
+      Most are not regulated like a broker.</li>
+      <li><b>You never own anything.</b> No compounding: every profit is paid out or capped, and a bad week resets you to zero.</li>
+    </ul>
+  </div>
+
+  <div class="warn" style="margin-top:3mm"><b>When it can make sense:</b> you already have <b>100+ trades</b> with a positive expectancy
+  (page 28), you treat the fee as a cost you can lose, and you pick a firm with a long, public history of paying. Even then: it's a
+  side bet, not your plan.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Challenge</b> the paid test</span>
+    <span class="chip"><b>Funded account</b> often simulated</span>
+    <span class="chip"><b>Trailing drawdown</b> limit counted from your high</span>
+    <span class="chip"><b>Payout</b> your share, if approved</span>
+  </div>
+  <div class="remember"><b>Remember:</b> a prop firm <b>rents</b> you an account under its rules, and most of its income is your
+  failed fees. The next page shows the better road: <b>your own fund</b>.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Build your own fund →</span></div>
+</div>
+
+<div class="page" id="p33">
+  <div class="top"><span><b>Chapter 4</b> &nbsp;·&nbsp; Risk management</span><span class="num">33</span></div>
+  <h1>Build your own fund instead</h1>
+  <p class="lead">Your own account is slower to start and <b>yours forever</b>: no fees, no deadline, no rules except your own, and
+  every profit stays in to <b>compound</b>. Small, steady and owned beats big, rented and temporary.</p>
+
+  <h2>$5,000 start + $300 a month, for 5 years</h2>
+  <svg viewBox="0 0 640 190" style="width:100%;height:52mm">
+    <line x1="40" y1="160" x2="630" y2="160" stroke="#0f172a"/>
+    <g font-size="10.5" text-anchor="middle" fill="#334155" font-weight="700">
+      <text x="120" y="176">Year 1</text><text x="235" y="176">Year 2</text><text x="350" y="176">Year 3</text><text x="465" y="176">Year 4</text><text x="580" y="176">Year 5</text></g>
+    <!-- deposits: 8,600 12,200 15,800 19,400 23,000 ; with 1%/month: 9,439 14,441 20,077 26,428 33,584 ; scale 150px = 34,000 -->
+    <g fill="#cbd5e1"><rect x="95" y="122" width="24" height="38"/><rect x="210" y="106" width="24" height="54"/><rect x="325" y="90" width="24" height="70"/>
+      <rect x="440" y="74" width="24" height="86"/><rect x="555" y="59" width="24" height="101"/></g>
+    <g fill="#16a34a"><rect x="121" y="118" width="24" height="42"/><rect x="236" y="96" width="24" height="64"/><rect x="351" y="71" width="24" height="89"/>
+      <rect x="466" y="43" width="24" height="117"/><rect x="581" y="12" width="24" height="148"/></g>
+    <g font-size="9.5" text-anchor="middle" font-weight="700"><text x="133" y="112" fill="#166534">$9.4k</text><text x="248" y="90" fill="#166534">$14.4k</text>
+      <text x="363" y="65" fill="#166534">$20.1k</text><text x="478" y="37" fill="#166534">$26.4k</text><text x="593" y="8" fill="#166534">$33.6k</text>
+      <text x="567" y="53" fill="#64748b">$23k</text></g>
+    <rect x="40" y="10" width="12" height="12" fill="#cbd5e1"/><text x="58" y="20" font-size="10.5" fill="#334155">only your deposits</text>
+    <rect x="40" y="28" width="12" height="12" fill="#16a34a"/><text x="58" y="38" font-size="10.5" fill="#334155">deposits + 1% a month from trading, left in</text>
+  </svg>
+  <p class="s"><b>1% a month</b> (about 12.7% a year) is a good, realistic goal for a skilled trader, not a promise. After 5 years
+  the trading added <b>$10,600</b> on top of $23,000 deposited, and it keeps growing faster every year because the profits earn too.</p>
+
+  <h2>Prop firm vs your own fund</h2>
+  <table class="t">
+    <tr><th></th><th>Prop firm</th><th>Your own fund</th></tr>
+    <tr><td>Who owns the money</td><td class="r">the firm (often a simulation)</td><td class="g">you</td></tr>
+    <tr><td>Fees</td><td class="r">every challenge and reset</td><td class="g">none, just trading costs</td></tr>
+    <tr><td>Deadline and pressure</td><td class="r">profit target, daily limits from them</td><td class="g">your own pace, your own limits</td></tr>
+    <tr><td>Profits</td><td class="r">paid out, if approved; nothing compounds</td><td class="g">stay in and compound</td></tr>
+    <tr><td>If the company closes</td><td class="r">your account is gone</td><td class="g">your broker is regulated, the money is yours</td></tr>
+  </table>
+
+  <h2>The road, step by step</h2>
+  <div class="check" style="grid-template-columns:1fr">
+    <div><b>1.</b> Demo until 100+ trades show a positive expectancy (page 28).</div>
+    <div><b>2.</b> Open a small live account with money you can afford to lose. Risk 0.25–0.5% per trade.</div>
+    <div><b>3.</b> Add a fixed amount every month, like a savings plan. Never add to "win back" a loss.</div>
+    <div><b>4.</b> Leave the profits in. Raise risk to 1% only after a new account high and a good 3 months.</div>
+  </div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Compounding</b> profits that earn profits</span>
+    <span class="chip"><b>Own capital</b> money that is yours</span>
+    <span class="chip"><b>Monthly deposit</b> steady growth fuel</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the money for six failed challenges is a real account. Build <b>skill</b> on demo, build
+  <b>capital</b> month by month, and let time do the heavy lifting.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Chapter 5: Fundamentals and news →</span></div>
+</div>
+<div class="nav"><a href="index.html">Contents</a> &nbsp;·&nbsp; <a href="chapter-3.html">← The trade</a> &nbsp;·&nbsp; <span class="here">Chapter 4: Risk management</span> &nbsp;·&nbsp; <a href="chapter-5.html">Fundamentals and news →</a> &nbsp;·&nbsp; <a href="TradingFromZero.pdf">Download PDF</a></div>
+<script>
+  function fit() { var z = Math.min(1, (document.documentElement.clientWidth - 12) / 794);
+    document.querySelectorAll('.page').forEach(function (p) { p.style.zoom = z; }); }
+  window.addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>

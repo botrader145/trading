@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading from Zero · Chapter 2: Reading the chart</title>
+<link rel="stylesheet" href="book.css">
+</head>
+<body>
+<div class="nav"><a href="index.html">Contents</a> &nbsp;·&nbsp; <a href="chapter-1.html">← Start here</a> &nbsp;·&nbsp; <span class="here">Chapter 2: Reading the chart</span> &nbsp;·&nbsp; <a href="chapter-3.html">The trade →</a> &nbsp;·&nbsp; <a href="TradingFromZero.pdf">Download PDF</a></div>
+<div class="page" id="p7">
+  <div class="top"><span><b>Chapter 2</b> &nbsp;·&nbsp; Reading the chart</span><span class="num">7</span></div>
+  <h1>The candle</h1>
+  <p class="lead">A chart is made of <b>candles</b>. One candle shows what the price did during <b>one period of time</b>,
+  for example 15 minutes. It tells you four prices: where it <b>opened</b>, how <b>high</b> and how <b>low</b> it went,
+  and where it <b>closed</b>.</p>
+
+  <div class="two" style="align-items:center">
+    <svg viewBox="0 0 400 230" style="width:100%;height:62mm">
+      <!-- green: O 3650 H 3662 L 3645 C 3658 -->
+      <line x1="95" y1="20" x2="95" y2="200" stroke="#16a34a" stroke-width="3"/>
+      <rect x="75" y="62" width="40" height="85" rx="3" fill="#16a34a"/>
+      <g stroke="#94a3b8" stroke-width="1"><path d="M60 20 v40"/><path d="M60 64 v81"/><path d="M60 149 v51"/></g>
+      <g font-size="10" fill="#64748b" text-anchor="end"><text x="55" y="44">upper wick</text><text x="55" y="108">body</text><text x="55" y="178">lower wick</text></g>
+      <g font-size="11" font-weight="700" fill="#166534"><text x="122" y="24">High 3,662</text><text x="122" y="66">Close 3,658</text><text x="122" y="151">Open 3,650</text><text x="122" y="203">Low 3,645</text></g>
+      <text x="95" y="222" font-size="12" font-weight="800" text-anchor="middle" fill="#16a34a">GREEN: closed UP</text>
+      <!-- red: O 3658 H 3662 L 3645 C 3650 -->
+      <line x1="290" y1="20" x2="290" y2="200" stroke="#dc2626" stroke-width="3"/>
+      <rect x="270" y="62" width="40" height="85" rx="3" fill="#dc2626"/>
+      <g font-size="11" font-weight="700" fill="#991b1b"><text x="317" y="24">High</text><text x="317" y="66">Open</text><text x="317" y="151">Close</text><text x="317" y="203">Low</text></g>
+      <text x="290" y="222" font-size="12" font-weight="800" text-anchor="middle" fill="#dc2626">RED: closed DOWN</text>
+    </svg>
+    <div>
+      <div class="tip"><b>Green</b> (bullish): the close is <b>above</b> the open. Buyers won the period.<br>
+      <b>Red</b> (bearish): the close is <b>below</b> the open. Sellers won.<br><br>
+      The <b>body</b> runs from open to close. The <b>wicks</b> (also called shadows) show how far price went
+      and then came back.</div>
+      <p class="s" style="margin-top:2.5mm"><b>Read the example:</b> in these 15 minutes gold opened at 3,650, dipped to 3,645,
+      jumped to 3,662 and closed at 3,658. Buyers won by $8, but sellers pushed it back $4 from the top.</p>
+    </div>
+  </div>
+
+  <h2>Read any candle in three seconds</h2>
+  <div class="four">
+    <div class="mini"><svg viewBox="0 0 60 90"><line x1="30" y1="8" x2="30" y2="84" stroke="#16a34a" stroke-width="2.5"/><rect x="18" y="12" width="24" height="68" rx="2" fill="#16a34a"/></svg>
+      <b>Big body, tiny wicks</b><span>one side was in control the whole time: strength</span></div>
+    <div class="mini"><svg viewBox="0 0 60 90"><line x1="30" y1="8" x2="30" y2="84" stroke="#16a34a" stroke-width="2.5"/><rect x="18" y="12" width="24" height="16" rx="2" fill="#16a34a"/></svg>
+      <b>Long lower wick</b><span>sellers pushed down, buyers pushed it all the way back: rejection of lower prices</span></div>
+    <div class="mini"><svg viewBox="0 0 60 90"><line x1="30" y1="8" x2="30" y2="84" stroke="#64748b" stroke-width="2.5"/><rect x="16" y="45" width="28" height="3" fill="#64748b"/></svg>
+      <b>Almost no body</b><span>opened and closed at the same price: nobody won, indecision</span></div>
+    <div class="mini"><svg viewBox="0 0 60 90"><line x1="30" y1="8" x2="30" y2="84" stroke="#dc2626" stroke-width="2.5"/><rect x="18" y="60" width="24" height="16" rx="2" fill="#dc2626"/></svg>
+      <b>Long upper wick</b><span>buyers pushed up, sellers slammed it back down: rejection of higher prices</span></div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">In <b>MT5</b> press <b>Ctrl+D</b> to open the Data Window, then move your mouse over any candle: it shows that
+  candle's open, high, low and close. Say out loud who won each of the last five candles, and by how much.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Candle</b> price action in one period</span>
+    <span class="chip"><b>OHLC</b> open, high, low, close</span>
+    <span class="chip"><b>Body</b> from open to close</span>
+    <span class="chip"><b>Wick</b> how far price went and came back</span>
+    <span class="chip"><b>Bullish / bearish</b> up / down</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the body says <b>who won</b> the period. The wicks say <b>where the loser fought back</b>.
+  Colours are only a setting: some charts use white and black.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Timeframes →</span></div>
+</div>
+
+<div class="page" id="p8">
+  <div class="top"><span><b>Chapter 2</b> &nbsp;·&nbsp; Reading the chart</span><span class="num">8</span></div>
+  <h1>Timeframes</h1>
+  <p class="lead">The <b>timeframe</b> is how much time one candle covers. Same market, same day: on a 1-minute chart you see
+  hundreds of candles, on a daily chart just one. Zooming out <b>doesn't change the price, only how much detail you see.</b></p>
+
+  <div class="two" style="align-items:center">
+    <svg viewBox="0 0 360 215" style="width:100%;height:56mm">
+      <!-- 4 x 15m: (O,H,L,C) 3650/3656/3648/3655, 3655/3660/3652/3653, 3653/3654/3645/3647, 3647/3662/3646/3658 -->
+      <g stroke-width="2.5">
+        <line x1="32" y1="84" x2="32" y2="168" stroke="#16a34a"/><rect x="22" y="94" width="20" height="53" fill="#16a34a"/>
+        <line x1="72" y1="41" x2="72" y2="126" stroke="#dc2626"/><rect x="62" y="94" width="20" height="21" fill="#dc2626"/>
+        <line x1="112" y1="105" x2="112" y2="200" stroke="#dc2626"/><rect x="102" y="115" width="20" height="64" fill="#dc2626"/>
+        <line x1="152" y1="20" x2="152" y2="189" stroke="#16a34a"/><rect x="142" y="62" width="20" height="117" fill="#16a34a"/>
+      </g>
+      <text x="92" y="212" font-size="11" text-anchor="middle" fill="#334155" font-weight="700">4 × 15-minute candles</text>
+      <text x="215" y="116" font-size="26" text-anchor="middle" fill="#94a3b8">=</text>
+      <line x1="290" y1="20" x2="290" y2="200" stroke="#16a34a" stroke-width="3"/><rect x="268" y="62" width="44" height="85" rx="3" fill="#16a34a"/>
+      <text x="290" y="212" font-size="11" text-anchor="middle" fill="#334155" font-weight="700">1 one-hour candle</text>
+    </svg>
+    <div class="tip">The 1-hour candle takes the <b>open of the first</b> 15-minute candle, the <b>close of the last</b>, and the
+    <b>highest high</b> and <b>lowest low</b> of all four.<br><br>
+    The 15-minute chart shows a fight: up, down, down, then a big push up. The 1-hour candle only shows the
+    result: a green candle with wicks. <b>Both are true.</b> (It is page 7's candle.)</div>
+  </div>
+
+  <h2>The common timeframes</h2>
+  <table class="t">
+    <tr><th>Button</th><th>One candle =</th><th>Used by</th><th>Good for</th></tr>
+    <tr><td>M1, M5</td><td>1 or 5 minutes</td><td>scalpers, day traders</td><td>timing the exact entry</td></tr>
+    <tr><td>M15</td><td>15 minutes</td><td>day traders</td><td>setups during one session</td></tr>
+    <tr><td>H1, H4</td><td>1 or 4 hours</td><td>day and swing traders</td><td>key levels, the direction of the week</td></tr>
+    <tr><td>D1</td><td>1 day</td><td>swing traders, investors</td><td>the big trend, the big levels</td></tr>
+    <tr><td>W1, MN</td><td>1 week, 1 month</td><td>investors</td><td>the very big picture</td></tr>
+  </table>
+
+  <h2>Top-down: look from big to small</h2>
+  <div class="flow3">
+    <div class="box"><span class="tag">1 · DAILY</span><b>Which way?</b>The trend: are we going up, down or sideways?</div>
+    <div class="arr">→</div>
+    <div class="box"><span class="tag">2 · 1 HOUR</span><b>Where?</b>The levels where price turned before (page 11).</div>
+    <div class="arr">→</div>
+    <div class="box"><span class="tag">3 · 15 / 5 MIN</span><b>When?</b>The candle that says "now" at that level (page 9).</div>
+  </div>
+  <p class="s" style="margin-top:2mm">When the timeframes disagree, the <b>bigger one usually wins</b>. A sell signal on 5 minutes
+  inside a strong daily uptrend is a small pullback, not a new trend.</p>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Timeframe</b> time one candle covers</span>
+    <span class="chip"><b>HTF / LTF</b> higher / lower timeframe</span>
+    <span class="chip"><b>Top-down</b> big picture first, then zoom in</span>
+    <span class="chip"><b>M15, H1, D1</b> 15 minutes, 1 hour, 1 day</span>
+  </div>
+  <div class="remember"><b>Remember:</b> pick <b>one</b> timeframe to trade on, and always check the one <b>above</b> it
+  before you click. Don't flip timeframes until one of them agrees with you.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Candle patterns that matter →</span></div>
+</div>
+
+<div class="page" id="p9">
+  <div class="top"><span><b>Chapter 2</b> &nbsp;·&nbsp; Reading the chart</span><span class="num">9</span></div>
+  <h1>Candle patterns that matter</h1>
+  <p class="lead">There are dozens of named patterns. You need <b>four</b>. Each one tells a short story about buyers and
+  sellers, and each comes in an up version and a mirrored down version.</p>
+
+  <div class="two">
+    <div class="card pat"><svg viewBox="0 0 120 100">
+        <line x1="40" y1="28" x2="40" y2="78" stroke="#dc2626" stroke-width="2.5"/><rect x="30" y="36" width="20" height="30" fill="#dc2626"/>
+        <line x1="75" y1="18" x2="75" y2="90" stroke="#16a34a" stroke-width="2.5"/><rect x="63" y="26" width="24" height="56" fill="#16a34a"/></svg>
+      <div><h3>Engulfing</h3><p>A small red candle, then a green one whose body <b>covers it completely</b>. Sellers had the
+      first period; buyers took all of it back and more. <b>Bearish engulfing</b> is the mirror at a top.</p></div></div>
+    <div class="card pat"><svg viewBox="0 0 120 100">
+        <line x1="10" y1="90" x2="110" y2="90" stroke="#94a3b8" stroke-dasharray="4 3"/>
+        <line x1="60" y1="12" x2="60" y2="88" stroke="#16a34a" stroke-width="2.5"/><rect x="50" y="16" width="20" height="14" fill="#16a34a"/>
+        <text x="110" y="85" font-size="9" text-anchor="end" fill="#64748b">support</text></svg>
+      <div><h3>Pin bar (hammer)</h3><p>Small body at the top, <b>lower wick at least twice the body</b>. Price was pushed down hard and
+      rejected. At the top of a move, the mirror is a <b>shooting star</b>: long wick up.</p></div></div>
+    <div class="card pat"><svg viewBox="0 0 120 100">
+        <line x1="60" y1="20" x2="60" y2="84" stroke="#64748b" stroke-width="2.5"/><rect x="46" y="51" width="28" height="3" fill="#64748b"/></svg>
+      <div><h3>Doji</h3><p>Open and close almost the same: <b>a cross</b>. Neither side won. On its own it means little; after a
+      long move <b>at a key level</b>, it says the move is running out of fuel.</p></div></div>
+    <div class="card pat"><svg viewBox="0 0 120 100">
+        <line x1="45" y1="14" x2="45" y2="90" stroke="#dc2626" stroke-width="2.5"/><rect x="33" y="22" width="24" height="58" fill="#dc2626"/>
+        <line x1="80" y1="36" x2="80" y2="70" stroke="#16a34a" stroke-width="2.5"/><rect x="72" y="42" width="16" height="22" fill="#16a34a"/>
+        <g stroke="#2563eb" stroke-dasharray="3 3"><line x1="20" y1="14" x2="110" y2="14"/><line x1="20" y1="90" x2="110" y2="90"/></g></svg>
+      <div><h3>Inside bar</h3><p>A candle that stays <b>inside the previous candle's high and low</b>. The market pauses and builds
+      pressure. A break of the big candle's high or low often starts the next move.</p></div></div>
+  </div>
+
+  <h2>A pattern alone is not a signal</h2>
+  <div class="three">
+    <div class="card"><span class="tag">1 · WHERE?</span><h3>At a level</h3><p>A hammer <b>on support</b> means something. The same
+      hammer in the middle of nowhere is noise.</p></div>
+    <div class="card"><span class="tag">2 · WHICH WAY?</span><h3>With the trend</h3><p>A bullish pattern in an <b>uptrend</b> has
+      the wind behind it. Against the trend, it often fails.</p></div>
+    <div class="card"><span class="tag">3 · CONFIRMED?</span><h3>Next candle agrees</h3><p>Wait for the next candle to <b>break the
+      pattern's high</b> (for a buy) before you trust it.</p></div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">Open a gold <b>H1</b> chart and scroll back one week. Find three engulfing candles and three pin bars. For each,
+  ask the three questions above. Which ones worked? You will see that the ones at a level, with the trend, worked best.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Engulfing</b> body covers the one before</span>
+    <span class="chip"><b>Pin bar</b> long wick = rejection</span>
+    <span class="chip"><b>Doji</b> open = close</span>
+    <span class="chip"><b>Inside bar</b> inside the previous range</span>
+    <span class="chip"><b>Confirmation</b> the next candle agrees</span>
+  </div>
+  <div class="remember"><b>Remember:</b> <b>where</b> a pattern appears matters more than the pattern itself. Location first,
+  trend second, pattern last.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Trend or range? →</span></div>
+</div>
+
+<div class="page" id="p10">
+  <div class="top"><span><b>Chapter 2</b> &nbsp;·&nbsp; Reading the chart</span><span class="num">10</span></div>
+  <h1>Trend or range?</h1>
+  <p class="lead">Price never moves in a straight line. It moves in <b>waves</b>. Look at the tops and bottoms of the waves
+  and the market is always doing one of three things: going <b>up</b>, going <b>down</b>, or going <b>sideways</b>.</p>
+
+  <div class="three">
+    <div class="card long"><span class="tag">UPTREND</span>
+      <svg viewBox="0 0 200 110" style="width:100%;height:30mm;margin-top:1.5mm">
+        <polyline fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" points="8,98 40,62 62,78 92,42 112,58 142,24 162,38 192,10"/>
+        <g font-size="10" font-weight="800" fill="#166534" text-anchor="middle"><text x="92" y="34">HH</text><text x="142" y="16">HH</text>
+        <text x="62" y="92">HL</text><text x="112" y="72">HL</text><text x="162" y="52">HL</text></g></svg>
+      <p><b>Higher highs</b> and <b>higher lows</b>: every dip stops above the last one.</p>
+      <div class="ex"><b>Do:</b> buy the dips (the higher lows).</div></div>
+    <div class="card short"><span class="tag">DOWNTREND</span>
+      <svg viewBox="0 0 200 110" style="width:100%;height:30mm;margin-top:1.5mm">
+        <polyline fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round" points="8,12 40,48 62,32 92,68 112,52 142,86 162,72 192,100"/>
+        <g font-size="10" font-weight="800" fill="#991b1b" text-anchor="middle"><text x="92" y="82">LL</text><text x="142" y="100">LL</text>
+        <text x="62" y="24">LH</text><text x="112" y="44">LH</text><text x="162" y="64">LH</text></g></svg>
+      <p><b>Lower highs</b> and <b>lower lows</b>: every bounce stops below the last one.</p>
+      <div class="ex"><b>Do:</b> sell the bounces (the lower highs).</div></div>
+    <div class="card"><span class="tag">RANGE</span>
+      <svg viewBox="0 0 200 110" style="width:100%;height:30mm;margin-top:1.5mm">
+        <g stroke="#94a3b8" stroke-dasharray="5 4"><line x1="0" y1="22" x2="200" y2="22"/><line x1="0" y1="88" x2="200" y2="88"/></g>
+        <polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" points="8,80 35,24 62,86 92,26 118,84 146,30 172,87 194,55"/></svg>
+      <p>Tops at the <b>same level</b>, bottoms at the <b>same level</b>: nobody is winning.</p>
+      <div class="ex"><b>Do:</b> buy the floor, sell the ceiling, or wait for a break.</div></div>
+  </div>
+
+  <h2>The 10-second trend test</h2>
+  <div class="tip">1. Open the <b>daily</b> chart and zoom out to about 3 months.<br>
+  2. Put a finger on the left edge and one on the right edge. Is the right side clearly <b>higher</b>, clearly <b>lower</b>, or about the same?<br>
+  3. Check the last two bottoms and the last two tops. Do they agree with your fingers? Then you know the trend.</div>
+
+  <h2>How each one trades</h2>
+  <table class="t">
+    <tr><th></th><th>Uptrend</th><th>Downtrend</th><th>Range</th></tr>
+    <tr><td>Main direction</td><td class="g">buy only</td><td class="r">sell only</td><td>both, from the edges</td></tr>
+    <tr><td>Entry</td><td>after a dip, at a higher low</td><td>after a bounce, at a lower high</td><td>at the floor or ceiling</td></tr>
+    <tr><td>Stop loss</td><td>under the last higher low</td><td>above the last lower high</td><td>just outside the range</td></tr>
+    <tr><td>It ends when</td><td>price makes a lower low</td><td>price makes a higher high</td><td>price closes outside the range</td></tr>
+  </table>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Trend</b> a clear direction</span>
+    <span class="chip"><b>HH / HL</b> higher high / higher low</span>
+    <span class="chip"><b>LH / LL</b> lower high / lower low</span>
+    <span class="chip"><b>Range</b> sideways between two levels</span>
+    <span class="chip"><b>Pullback</b> a dip inside a trend</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the trend is your friend. As a beginner, trade <b>only in its direction</b>, and when
+  you can't tell which way it goes, that is your answer: <b>stay out</b>.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Support and resistance →</span></div>
+</div>
+
+<div class="page" id="p11">
+  <div class="top"><span><b>Chapter 2</b> &nbsp;·&nbsp; Reading the chart</span><span class="num">11</span></div>
+  <h1>Support and resistance</h1>
+  <p class="lead"><b>Support</b> is a price where falling markets have stopped before: buyers showed up there.
+  <b>Resistance</b> is where rising markets have stopped: sellers showed up there. Markets remember these prices.</p>
+
+  <svg viewBox="0 0 640 175" style="width:100%;height:50mm">
+    <rect x="0" y="40" width="640" height="14" fill="#fee2e2"/><rect x="0" y="128" width="400" height="14" fill="#dcfce7"/>
+    <text x="6" y="35" font-size="11" font-weight="800" fill="#991b1b">RESISTANCE ZONE 3,700</text>
+    <text x="6" y="160" font-size="11" font-weight="800" fill="#166534">SUPPORT ZONE 3,640</text>
+    <polyline fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round"
+      points="10,110 50,136 95,52 140,132 185,46 230,134 275,50 320,92 345,70 375,30 400,14 430,38 455,50 480,30 520,12 560,22 600,6 635,2"/>
+    <g fill="none" stroke-width="2"><circle cx="50" cy="136" r="7" stroke="#16a34a"/><circle cx="140" cy="132" r="7" stroke="#16a34a"/><circle cx="230" cy="134" r="7" stroke="#16a34a"/>
+    <circle cx="95" cy="52" r="7" stroke="#dc2626"/><circle cx="185" cy="46" r="7" stroke="#dc2626"/><circle cx="275" cy="50" r="7" stroke="#dc2626"/>
+    <circle cx="455" cy="50" r="8" stroke="#2563eb" stroke-width="2.6"/></g>
+    <text x="455" y="80" font-size="11" font-weight="700" text-anchor="middle" fill="#1d4ed8">broken resistance</text>
+    <text x="455" y="93" font-size="11" font-weight="700" text-anchor="middle" fill="#1d4ed8">is now support</text>
+  </svg>
+
+  <div class="two">
+    <div><h2 style="margin-top:2mm">Why prices remember</h2><ul class="l">
+      <li>traders who missed the last bounce <b>wait there with orders</b></li>
+      <li>traders stuck in a loss <b>get out at their entry</b> when price comes back</li>
+      <li><b>round numbers</b> attract orders: 3,600, 3,700, 7,000</li>
+      <li>everyone watches the <b>same obvious levels</b>, so they work</li></ul></div>
+    <div><h2 style="margin-top:2mm">Levels worth marking</h2><ul class="l">
+      <li><b>yesterday's high and low</b> (PDH / PDL)</li>
+      <li>clear turning points on <b>H1 / H4</b>, touched two times or more</li>
+      <li>round numbers</li>
+      <li>the <b>high and low of the session</b> so far (page 14)</li></ul></div>
+  </div>
+
+  <h2>Draw it right</h2>
+  <div class="three">
+    <div class="card"><h3>A zone, not a line</h3><p>Price rarely turns at the exact same cent. Mark a band a few dollars
+      wide where the <b>wicks</b> cluster.</p></div>
+    <div class="card"><h3>Fewer is better</h3><p>Three or four levels on a chart, not twenty. If everything is a level,
+      <b>nothing is</b>.</p></div>
+    <div class="card"><h3>Roles flip</h3><p>When resistance breaks, it often becomes <b>support</b> on the way back (the blue
+      circle). That retest is a classic entry (page 12).</p></div>
+  </div>
+
+  <h2>Try it now</h2>
+  <div class="tip">On a gold <b>H1</b> chart, mark four zones: <b>yesterday's high</b>, <b>yesterday's low</b>, and the
+  <b>round numbers</b> just above and below the price (3,600, 3,700, ...). Tomorrow, watch what price does at each one. Write it down.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Support</b> where buyers stepped in before</span>
+    <span class="chip"><b>Resistance</b> where sellers stepped in before</span>
+    <span class="chip"><b>Zone</b> a price band, not one price</span>
+    <span class="chip"><b>PDH / PDL</b> previous day high / low</span>
+    <span class="chip"><b>Role reversal</b> old ceiling, new floor</span>
+  </div>
+  <div class="remember"><b>Remember:</b> a level is not a wall, it's a place where something <b>may</b> happen. Plan your trade at
+  the level, then let the candles (page 9) tell you if it holds.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Break and retest →</span></div>
+</div>
+
+<div class="page" id="p12">
+  <div class="top"><span><b>Chapter 2</b> &nbsp;·&nbsp; Reading the chart</span><span class="num">12</span></div>
+  <h1>Break and retest</h1>
+  <p class="lead">Trends don't end out of nowhere. First the market <b>stops making new highs</b>, then it <b>breaks the last
+  low</b>, then it often comes back to <b>test the broken level</b> before it really goes. That is a trade.</p>
+
+  <svg viewBox="0 0 640 185" style="width:100%;height:52mm">
+    <line x1="170" y1="92" x2="420" y2="92" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="425" y="96" font-size="10.5" fill="#64748b">last higher low</text>
+    <polyline fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"
+      points="10,150 60,95 90,122 140,62 170,92 220,30 250,70 285,58 320,120 360,90 420,170 470,145 520,178"/>
+    <g font-size="10.5" font-weight="800" text-anchor="middle"><text x="140" y="52" fill="#166534">HH</text><text x="220" y="22" fill="#166534">HH</text>
+      <text x="90" y="138" fill="#166534">HL</text><text x="170" y="108" fill="#166534">HL</text><text x="285" y="50" fill="#991b1b">no new high</text></g>
+    <g font-size="12" font-weight="800"><circle cx="320" cy="120" r="12" fill="#dc2626"/><text x="320" y="124.5" text-anchor="middle" fill="#fff">1</text>
+      <circle cx="360" cy="90" r="12" fill="#f59e0b"/><text x="360" y="94.5" text-anchor="middle" fill="#fff">2</text>
+      <circle cx="420" cy="170" r="12" fill="#2563eb"/><text x="420" y="174.5" text-anchor="middle" fill="#fff">3</text></g>
+  </svg>
+
+  <div class="three">
+    <div class="card short"><span class="tag" style="background:#dc2626">1 · BREAK</span><h3>The floor gives way</h3>
+      <p>A candle <b>closes below</b> the last higher low. The uptrend is broken. Don't sell yet: many breaks snap back.</p></div>
+    <div class="card" style="background:#fffbeb;border-color:#fcd34d"><span class="tag" style="background:#f59e0b">2 · RETEST</span><h3>Back to the level</h3>
+      <p>Price returns to the broken level from below. The old floor is now a <b>ceiling</b>. Watch for a rejection candle there.</p></div>
+    <div class="card"><span class="tag">3 · GO</span><h3>Enter, with a plan</h3>
+      <p>Sell on the rejection. Stop <b>above the retest high</b>. Target the next support below.</p></div>
+  </div>
+
+  <h2>The same thing for a buy, in numbers (gold)</h2>
+  <table class="t">
+    <tr><th>Step</th><th>What happens</th><th>Price</th></tr>
+    <tr><td>Level</td><td>resistance that held three times</td><td>3,680</td></tr>
+    <tr><td>1 · Break</td><td>an H1 candle closes clearly above it</td><td>close 3,686</td></tr>
+    <tr><td>2 · Retest</td><td>price dips back to the old resistance, a hammer forms</td><td>low 3,681</td></tr>
+    <tr><td>3 · Go</td><td>buy as the next candle breaks the hammer's high</td><td>entry 3,684</td></tr>
+    <tr><td>Plan</td><td>stop under the retest, target the next resistance</td><td>SL 3,676 · TP 3,708: risk $8 to make $24</td></tr>
+  </table>
+
+  <h2>The trap: a fake break</h2>
+  <div class="warn">Price pokes above the level, everyone buys, and the candle <b>closes back inside</b>. That's a fakeout, and
+  the buyers are now trapped. Two rules protect you: wait for a <b>candle close</b> beyond the level, and wait for the <b>retest</b>.
+  You will miss a few runaway moves. You will also miss most of the traps.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Structure</b> the pattern of highs and lows</span>
+    <span class="chip"><b>Break</b> a close beyond a level</span>
+    <span class="chip"><b>Retest</b> the return to the broken level</span>
+    <span class="chip"><b>Fakeout</b> a break that fails</span>
+  </div>
+  <div class="remember"><b>Remember:</b> the break tells you <b>what</b> changed. The retest tells you <b>where</b> to enter.
+  Buy the retest, not the break.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: Indicators in plain words →</span></div>
+</div>
+
+<div class="page" id="p13">
+  <div class="top"><span><b>Chapter 2</b> &nbsp;·&nbsp; Reading the chart</span><span class="num">13</span></div>
+  <h1>Indicators in plain words</h1>
+  <p class="lead">An <b>indicator</b> is a line calculated from past prices. It can't see the future: it <b>summarises the past</b>
+  in a way that's easier to read. Four of them cover almost everything a beginner needs.</p>
+
+  <svg viewBox="0 0 640 160" style="width:100%;height:42mm">
+    <text x="4" y="12" font-size="10" fill="#64748b">PRICE + MOVING AVERAGE</text>
+    <polyline fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" points="0,80 30,70 60,75 90,55 120,60 150,40 180,48 210,30 240,45 270,60 300,52 330,70 360,65 390,85 420,78 450,95 480,88 510,70 540,60 570,50 600,40 640,34"/>
+    <polyline fill="none" stroke="#f59e0b" stroke-width="3" stroke-linejoin="round" points="0,82 60,74 120,62 180,50 240,44 300,52 360,64 420,78 480,84 540,72 600,56 640,48"/>
+    <text x="640" y="62" font-size="10" text-anchor="end" fill="#b45309" font-weight="700">moving average</text>
+    <rect x="0" y="108" width="640" height="48" fill="#f8fafc"/>
+    <text x="4" y="104" font-size="10" fill="#64748b">RSI (0–100)</text>
+    <g stroke="#cbd5e1" stroke-dasharray="4 3"><line x1="0" y1="122" x2="640" y2="122"/><line x1="0" y1="142" x2="640" y2="142"/></g>
+    <g font-size="9" fill="#94a3b8"><text x="636" y="119" text-anchor="end">70 stretched up</text><text x="636" y="153" text-anchor="end">30 stretched down</text></g>
+    <polyline fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" points="0,130 30,122 60,128 90,118 120,124 150,115 180,126 210,116 240,132 270,140 300,130 330,141 360,134 390,146 420,135 450,147 480,134 510,124 540,121 570,118 600,115 640,113"/>
+  </svg>
+
+  <div class="two">
+    <div class="card"><span class="tag" style="background:#f59e0b">MOVING AVERAGE</span><h3>Which way is it going?</h3>
+      <p>The average close of the last N candles, drawn as a smooth line. <b>Sloping up</b> and price above it = uptrend.
+      Common: 20 (short), 50, 200 (long). <b>EMA</b> reacts faster than <b>SMA</b>.</p></div>
+    <div class="card"><span class="tag" style="background:#7c3aed">RSI</span><h3>Has it run too far, too fast?</h3>
+      <p>0 to 100. Above 70 = stretched up, below 30 = stretched down. In a strong trend it can stay stretched for days:
+      <b>not</b> a sell button.</p></div>
+    <div class="card"><span class="tag" style="background:#0891b2">ATR</span><h3>How much does it normally move?</h3>
+      <p>The average size of recent candles, in dollars or points. Gold ATR(14) on H1 = $8 means a normal hour moves $8.
+      Use it to set <b>stops that fit</b> the market.</p></div>
+    <div class="card"><span class="tag" style="background:#0f172a">VWAP</span><h3>What's the fair price today?</h3>
+      <p>The average price of the day, weighted by how much traded. Big players watch it. Price above VWAP = buyers
+      in charge <b>today</b>. Resets every session.</p></div>
+  </div>
+
+  <h2>A real rule built from two indicators</h2>
+  <div class="tip">One of the strategies tested for this guide: <b>buy the S&amp;P 500 when RSI(2) drops below 10</b>
+  (a sharp dip) <b>while the price is above its 100-day moving average</b> (still an uptrend). The moving average says
+  <i>which way</i>, the RSI says <i>when</i>. Two simple filters, one clear rule. Chapter 6 shows how to test rules like this.</div>
+
+  <h2>Try it now</h2>
+  <div class="tip">In TradingView, open the <b>S&amp;P 500 daily</b> chart and add <b>Moving Average</b> (length 200) and
+  <b>Relative Strength Index</b>. Find the last three times RSI went under 30. Was price above or below the 200 line, and what
+  happened in the next two weeks?</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>SMA / EMA</b> simple / exponential average</span>
+    <span class="chip"><b>RSI</b> speed of recent moves</span>
+    <span class="chip"><b>ATR</b> normal move size</span>
+    <span class="chip"><b>VWAP</b> today's volume-weighted average</span>
+    <span class="chip"><b>Lag</b> indicators react late</span>
+  </div>
+  <div class="remember"><b>Remember:</b> use indicators as <b>filters</b> (trend? stretched? normal move?), never as buy buttons.
+  Two or three on a chart is plenty. Ten indicators all saying the same thing is still one opinion.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Next: When to trade: sessions →</span></div>
+</div>
+
+<div class="page" id="p14">
+  <div class="top"><span><b>Chapter 2</b> &nbsp;·&nbsp; Reading the chart</span><span class="num">14</span></div>
+  <h1>When to trade: sessions</h1>
+  <p class="lead">Markets are open almost all day, but they are not <b>awake</b> all day. Most of the movement happens when the big
+  financial centres are open, and the busiest hour of all is when <b>London and New York overlap</b>.</p>
+
+  <svg viewBox="0 0 640 190" style="width:100%;height:56mm">
+    <g font-size="10" fill="#64748b" text-anchor="middle">
+      <text x="20" y="186">00</text><text x="70" y="186">02</text><text x="120" y="186">04</text><text x="170" y="186">06</text><text x="220" y="186">08</text><text x="270" y="186">10</text>
+      <text x="320" y="186">12</text><text x="370" y="186">14</text><text x="420" y="186">16</text><text x="470" y="186">18</text><text x="520" y="186">20</text><text x="570" y="186">22</text><text x="620" y="186">24</text></g>
+    <rect x="382" y="4" width="75" height="168" fill="#fef3c7"/>
+    <text x="419" y="16" font-size="10" font-weight="800" text-anchor="middle" fill="#b45309">OVERLAP</text>
+    <rect x="45" y="24" width="225" height="16" rx="4" fill="#a78bfa"/><text x="52" y="36" font-size="10.5" font-weight="700" fill="#fff">ASIA (Tokyo) 01:00–10:00</text>
+    <rect x="245" y="46" width="212" height="16" rx="4" fill="#60a5fa"/><text x="252" y="58" font-size="10.5" font-weight="700" fill="#fff">LONDON 09:00–17:30</text>
+    <rect x="382" y="68" width="188" height="16" rx="4" fill="#2563eb"/><text x="389" y="80" font-size="10.5" font-weight="700" fill="#fff">NEW YORK 14:30–22:00</text>
+    <g fill="#cbd5e1">
+      <rect x="22" y="164" width="18" height="8"/><rect x="47" y="160" width="18" height="12"/><rect x="72" y="160" width="18" height="12"/><rect x="97" y="160" width="18" height="12"/>
+      <rect x="122" y="160" width="18" height="12"/><rect x="147" y="160" width="18" height="12"/><rect x="172" y="160" width="18" height="12"/><rect x="197" y="160" width="18" height="12"/>
+      <rect x="222" y="156" width="18" height="16"/><rect x="247" y="144" width="18" height="28"/><rect x="272" y="148" width="18" height="24"/><rect x="297" y="152" width="18" height="20"/>
+      <rect x="322" y="152" width="18" height="20"/><rect x="347" y="150" width="18" height="22"/></g>
+    <g fill="#f59e0b"><rect x="372" y="132" width="18" height="40"/><rect x="397" y="124" width="18" height="48"/><rect x="422" y="128" width="18" height="44"/><rect x="447" y="134" width="18" height="38"/></g>
+    <g fill="#cbd5e1"><rect x="472" y="144" width="18" height="28"/><rect x="497" y="150" width="18" height="22"/><rect x="522" y="154" width="18" height="18"/>
+      <rect x="547" y="158" width="18" height="14"/><rect x="572" y="162" width="18" height="10"/><rect x="597" y="164" width="18" height="8"/></g>
+    <text x="22" y="120" font-size="10" fill="#64748b">how much gold moves, hour by hour (typical shape)</text>
+  </svg>
+  <p class="s">Times in <b>Central European Time</b> (Amsterdam, Paris, Berlin). New York 9:30 = 15:30 here. For a few weeks in
+  March and October, Europe and the US change their clocks on different dates and these times shift by one hour.</p>
+
+  <table class="t">
+    <tr><th>Session</th><th>Character</th><th>For you</th></tr>
+    <tr><td>Asia</td><td>quiet; gold and indices drift in small ranges</td><td>mark its high and low: London often attacks them</td></tr>
+    <tr><td>London open 09:00</td><td>volume arrives; the first real move of the day</td><td>breakouts of the Asian range</td></tr>
+    <tr><td>US news 14:30</td><td>jobs, inflation and other data: sudden spikes, wide spreads</td><td>be flat, or wait 5–15 minutes after</td></tr>
+    <tr><td>NY open 15:30</td><td>stock market opens: the biggest move of the day for the S&amp;P and often gold</td><td>the classic day-trading window</td></tr>
+    <tr><td>After 18:00</td><td>Europe goes home; moves fade</td><td>manage trades, don't start new ones</td></tr>
+  </table>
+
+  <h2>Find your trading window</h2>
+  <div class="tip">Pick the <b>two busiest hours of your market</b> and trade only then. <b>S&amp;P 500:</b> 15:30–17:30.
+  <b>Gold:</b> 14:30–17:30. Outside your window: no new trades. Fewer hours, better trades, and a life outside the screen.</div>
+
+  <h2>Words from this page</h2>
+  <div class="words">
+    <span class="chip"><b>Session</b> hours a financial centre is open</span>
+    <span class="chip"><b>Overlap</b> two sessions open at once</span>
+    <span class="chip"><b>Volume</b> how much is traded</span>
+    <span class="chip"><b>NY open</b> 15:30 CET, the big one</span>
+  </div>
+  <div class="remember"><b>Remember:</b> trade when your market is <b>awake</b>. Quiet hours bring wide spreads and moves that go
+  nowhere; news minutes bring spikes that go everywhere.</div>
+  <div class="foot"><span>Trading from Zero · education, not financial advice</span><span>Chapter 3: The trade →</span></div>
+</div>
+<div class="nav"><a href="index.html">Contents</a> &nbsp;·&nbsp; <a href="chapter-1.html">← Start here</a> &nbsp;·&nbsp; <span class="here">Chapter 2: Reading the chart</span> &nbsp;·&nbsp; <a href="chapter-3.html">The trade →</a> &nbsp;·&nbsp; <a href="TradingFromZero.pdf">Download PDF</a></div>
+<script>
+  function fit() { var z = Math.min(1, (document.documentElement.clientWidth - 12) / 794);
+    document.querySelectorAll('.page').forEach(function (p) { p.style.zoom = z; }); }
+  window.addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>
