@@ -108,9 +108,12 @@
   .worksheet.promise { grid-template-columns: 1fr 50mm; gap: 1.8mm 5mm; }
   .road .you { background: #0f172a; color: #fff; border-color: #0f172a; }
 
+  /* chapter 8 code */
+  pre.code { margin: 0; background: #0f172a; color: #e2e8f0; border-radius: 3mm; padding: 3mm 4mm; font: 8.3pt/1.42 Consolas, "Cascadia Mono", monospace; white-space: pre; overflow: hidden; }
+  pre.code .kw { color: #93c5fd; } pre.code .cm { color: #86efac; }
   /* reference pages */
-  .gloss { column-count: 3; column-gap: 6mm; font-size: 8.4pt; line-height: 1.32; }
-  .gloss p { margin: 0 0 1.25mm; break-inside: avoid; }
+  .gloss { column-count: 3; column-gap: 6mm; font-size: 8.05pt; line-height: 1.27; }
+  .gloss p { margin: 0 0 .85mm; break-inside: avoid; }
   .gloss b { color: #1d4ed8; }
   .gloss .pg { color: #94a3b8; font-size: 7.6pt; white-space: nowrap; }
   .gloss h4 { margin: 2mm 0 1mm; font-size: 11pt; color: #0f172a; border-bottom: 1.5px solid #e2e8f0; break-after: avoid; }
